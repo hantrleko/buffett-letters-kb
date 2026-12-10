@@ -1,0 +1,18 @@
+{
+  "replace": {
+    "bh-2008-p001": "Berkshire's Corporate Performance vs. the S&P 500"
+  },
+  "set_type": {
+    "bh-2008-p001": "h"
+  },
+  "regex_replace": {
+    "bh-2008-p002": {
+      "pattern": "\\n\\s*Notes: Data are for calendar years with these exceptions: 1965 and 1966, year ended 9/30; 1967, 15 months ended$",
+      "repl": ""
+    },
+    "bh-2008-p003": {
+      "pattern": "^12/31\\.",
+      "repl": "Notes: Data are for calendar years with these exceptions: 1965 and 1966, year ended 9/30; 1967, 15 months ended 12/31."
+    }
+  }
+}

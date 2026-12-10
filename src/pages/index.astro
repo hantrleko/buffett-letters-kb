@@ -1,0 +1,54 @@
+---
+import { withBase } from '../lib/url';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import concepts from '../../content/entities/concepts.json';
+import companies from '../../content/entities/companies.json';
+import people from '../../content/entities/people.json';
+
+const letters = await getCollection('lettersEn');
+const translations = await getCollection('lettersZh');
+const years = letters.map((entry) => entry.data.year);
+const span = years.length ? `${Math.min(...years)}–${Math.max(...years)}` : '';
+const enParagraphCount = letters.reduce((sum, entry) => sum + entry.data.paragraphs.length, 0);
+const zhParagraphCount = translations.reduce((sum, entry) => sum + entry.data.paragraphs.length, 0);
+---
+
+<BaseLayout title="巴菲特股东信中英对照知识库">
+  <section class="hero">
+    <div class="eyebrow">Berkshire Hathaway shareholder letters</div>
+    <h1>在原文与译文之间，细读半个世纪的资本配置。</h1>
+    <p>
+      收录巴菲特致伯克希尔股东信（{span}），以逐段对齐的方式呈现英文原文与中文译文，并逐步扩展概念、公司、人物与知识图谱。
+    </p>
+    <div class="stat-grid">
+      <a class="stat-card" href={withBase('/buffett/letters/')}>
+        <strong>{letters.length}</strong>
+        <span>封股东信</span>
+      </a>
+      <div class="stat-card">
+        <strong>{enParagraphCount.toLocaleString()}</strong>
+        <span>个英文段落</span>
+      </div>
+      <div class="stat-card">
+        <strong>{zhParagraphCount.toLocaleString()}</strong>
+        <span>个已译段落</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-entities">
+    <div class="home-entity-column">
+      <div class="section-head"><h2>核心概念</h2><a href={withBase('/buffett/concepts/')}>全部概念 →</a></div>
+      {concepts.slice(0, 15).map((x: any) => <a class="home-entity-row" href={withBase(`/buffett/concepts/${x.id}/`)}><span>{x.zh}</span><small>{x.letterCount} 封信</small></a>)}
+    </div>
+    <div class="home-entity-column">
+      <div class="section-head"><h2>重要公司</h2><a href={withBase('/buffett/companies/')}>全部公司 →</a></div>
+      {companies.slice(0, 15).map((x: any) => <a class="home-entity-row" href={withBase(`/buffett/companies/${x.id}/`)}><span>{x.zh}</span><small>{x.letterCount} 封信</small></a>)}
+    </div>
+    <div class="home-entity-column">
+      <div class="section-head"><h2>关键人物</h2><a href={withBase('/buffett/people/')}>全部人物 →</a></div>
+      {people.slice(0, 10).map((x: any) => <a class="home-entity-row" href={withBase(`/buffett/people/${x.id}/`)}><span>{x.zh}</span><small>{x.letterCount} 封信</small></a>)}
+    </div>
+  </section>
+</BaseLayout>

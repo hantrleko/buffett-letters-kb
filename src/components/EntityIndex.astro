@@ -1,0 +1,24 @@
+---
+import { withBase } from '../lib/url';
+import BaseLayout from '../layouts/BaseLayout.astro';
+const { title, description, kind, entities } = Astro.props;
+const years = Array.from({ length: 48 }, (_, i) => 1977 + i);
+function heat(e: any, y: number) { const v = e.byYear?.[String(y)] || 0; return v ? Math.min(1, .25 + v / 5) : 0; }
+---
+<BaseLayout title={title} description={description}>
+  <h1 class="page-title">{title}</h1>
+  <p class="lede">{description}</p>
+  <div class="entity-sort">排序：<button data-sort="count">出现信件数</button><button data-sort="year">首次出现</button><button data-sort="alpha">名称</button></div>
+  <div class="entity-grid" id="entity-grid">
+    {entities.map((e:any)=>(
+      <a class="entity-card" href={withBase(`/buffett/${kind}/${e.id}/`)} data-count={e.letterCount} data-year={e.firstYear||9999} data-alpha={e.en.toLowerCase()}>
+        <strong>{e.zh}</strong><span class="en-font">{e.en}</span>
+        <span>{e.letterCount} 封信 · {e.paragraphCount} 段</span>
+        <span class="heatbar">{years.map(y=><i title={String(y)} style={`opacity:${heat(e,y)}`}></i>)}</span>
+      </a>
+    ))}
+  </div>
+  <script is:inline>
+    document.querySelectorAll('.entity-sort button').forEach(b=>b.addEventListener('click',()=>{const g=document.getElementById('entity-grid');[...g.children].sort((a,c)=>{const k=b.dataset.sort;if(k==='alpha')return a.dataset.alpha.localeCompare(c.dataset.alpha);if(k==='count')return Number(c.dataset[k])-Number(a.dataset[k]);return Number(a.dataset[k])-Number(c.dataset[k])}).forEach(x=>g.appendChild(x))}))
+  </script>
+</BaseLayout>

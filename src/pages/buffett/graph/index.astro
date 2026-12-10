@@ -1,0 +1,167 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import graphData from '../../../../content/data/graph.json';
+---
+
+<BaseLayout title="实体知识图谱" description="巴菲特股东信概念、公司和人物共现图谱">
+  <div class="graph-page">
+    <div class="graph-head">
+      <div>
+        <h1 class="page-title">知识图谱</h1>
+        <p class="lede">节点为 103 个实体；边为同段共现关系。统计的是信中的提及，不代表持仓。</p>
+      </div>
+      <div class="graph-controls">
+        <input id="graph-search" type="search" placeholder="搜索实体" />
+        <label>概念 <input type="checkbox" class="kind-filter" value="concepts" checked /></label>
+        <label>公司 <input type="checkbox" class="kind-filter" value="companies" checked /></label>
+        <label>人物 <input type="checkbox" class="kind-filter" value="people" checked /></label>
+        <label>年份 <input id="year-start" type="range" min="1977" max="2024" value="1977" /> <input id="year-end" type="range" min="1977" max="2024" value="2024" /> <span id="year-label">1977–2024</span></label>
+        <span id="graph-count"></span>
+      </div>
+    </div>
+    <div class="graph-layout">
+      <div id="sigma-container"></div>
+      <aside id="graph-side"><h2>实体</h2><p>点击节点查看简介。</p></aside>
+    </div>
+  </div>
+  <script type="application/json" id="graph-data" set:html={JSON.stringify(graphData)}></script>
+  <script>
+    // @ts-nocheck
+    import { withBase } from '../../../lib/url';
+    import Graph from 'graphology';
+    import Sigma from 'sigma';
+
+    const raw = JSON.parse(document.getElementById('graph-data').textContent);
+    const colors = { concepts: '#c86f4a', companies: '#56718f', people: '#6d8a58' };
+    const graph = new Graph();
+    for (const n of raw.nodes) graph.addNode(n.id, { ...n, label: n.zh, x: n.x, y: n.y, size: 5 + Math.sqrt(n.letterCount), color: colors[n.kind] });
+    for (const e of raw.edges) graph.addEdge(e.source, e.target, { ...e, size: Math.min(5, 0.6 + Math.sqrt(e.weight) / 3), color: '#99999955' });
+
+    const container = document.getElementById('sigma-container');
+    const renderer = new Sigma(graph, container, { renderEdgeLabels: false, labelRenderedSizeThreshold: 10.4, labelGridCellSize: 110, labelSize: 12 });
+    const baseGetLabels = renderer.labelGrid.getLabelsToDisplay.bind(renderer.labelGrid);
+    renderer.labelGrid.getLabelsToDisplay = (ratio, density) => {
+      const labels = baseGetLabels(ratio, density);
+      const context = renderer.canvasContexts.labels;
+      context.font = `normal ${renderer.settings.labelSize}px ${renderer.settings.labelFont}`;
+      const boxes = [];
+      return labels
+        .slice()
+        .sort((a, b) => (renderer.nodeDataCache[b]?.size ?? 0) - (renderer.nodeDataCache[a]?.size ?? 0))
+        .filter((node) => {
+          const attrs = renderer.nodeDataCache[node];
+          if (!attrs || attrs.hidden || !attrs.label) return false;
+          const point = renderer.framedGraphToViewport(attrs);
+          const size = renderer.scaleSize(attrs.size);
+          if (!attrs.forceLabel && size < renderer.settings.labelRenderedSizeThreshold) return false;
+          if (point.x < -150 || point.x > renderer.width + 150 || point.y < -50 || point.y > renderer.height + 50) return false;
+          if (attrs.forceLabel) return true;
+          const width = context.measureText(attrs.label).width + 8;
+          const height = renderer.settings.labelSize + 6;
+          const x1 = point.x + size + 2;
+          const y1 = point.y - height / 2;
+          const x2 = x1 + width;
+          const y2 = point.y + height / 2;
+          if (boxes.some((box) => x1 < box.x2 && x2 > box.x1 && y1 < box.y2 && y2 > box.y1)) return false;
+          boxes.push({ x1, y1, x2, y2 });
+          return true;
+        });
+    };
+    const side = document.getElementById('graph-side');
+    const count = document.getElementById('graph-count');
+    const start = document.getElementById('year-start');
+    const end = document.getElementById('year-end');
+    const label = document.getElementById('year-label');
+    let hovered = null;
+    let focusedNode = null;
+
+    function rangeYears() {
+      let a = Number(start.value), b = Number(end.value);
+      if (a > b) [a, b] = [b, a];
+      label.textContent = `${a}–${b}`;
+      return [a, b];
+    }
+    function inKinds(kind) { return [...document.querySelectorAll('.kind-filter')].find((x) => x.value === kind)?.checked; }
+    function edgeWeight(e, a, b) {
+      const by = graph.getEdgeAttribute(e, 'byYear') || {};
+      let n = 0;
+      for (const [y, v] of Object.entries(by)) { const yy = Number(y); if (yy >= a && yy <= b) n += Number(v); }
+      return n;
+    }
+    function refresh() {
+      const [a, b] = rangeYears();
+      let visible = 0;
+      graph.forEachNode((id, attrs) => {
+        let mentions = 0;
+        for (const [y, v] of Object.entries(attrs.byYear || {})) { const yy = Number(y); if (yy >= a && yy <= b) mentions += Number(v); }
+        const fullRange = a === 1977 && b === 2024;
+        const show = inKinds(attrs.kind) && (mentions > 0 || (fullRange && attrs.letterCount === 0));
+        graph.setNodeAttribute(id, 'hidden', !show);
+        const basis = a === 1977 && b === 2024 ? attrs.letterCount : mentions;
+        graph.setNodeAttribute(id, 'size', 5 + Math.sqrt(Math.max(1, basis)));
+        if (show) visible++;
+      });
+      graph.forEachEdge((id) => {
+        const w = edgeWeight(id, a, b);
+        const s = graph.source(id), t = graph.target(id);
+        graph.setEdgeAttribute(id, 'hidden', w === 0 || graph.getNodeAttribute(s, 'hidden') || graph.getNodeAttribute(t, 'hidden'));
+        graph.setEdgeAttribute(id, 'size', Math.min(5, 0.5 + Math.sqrt(Math.max(1, w)) / 3));
+      });
+      count.textContent = `${visible} 个节点`;
+      renderer.refresh();
+    }
+    function focusNode(id) {
+      const attrs = graph.getNodeAttributes(id);
+      if (focusedNode && focusedNode !== id) graph.setNodeAttribute(focusedNode, 'forceLabel', false);
+      focusedNode = id;
+      graph.setNodeAttribute(id, 'forceLabel', true);
+      side.innerHTML = `<div class="eyebrow">${attrs.kind}</div><h2>${attrs.zh} <span class="en-font">${attrs.en}</span></h2><p>${attrs.summary}</p><p>${attrs.letterCount} 封信</p><p><a href="${withBase(`/buffett/${attrs.kind}/${id}/`)}">打开实体页 →</a></p>`;
+      document.getElementById('graph-search').value = attrs.zh;
+      const position = renderer.getNodeDisplayData(id) || attrs;
+      renderer.getCamera().animate({ x: position.x, y: position.y, ratio: 0.68 }, { duration: 400 });
+    }
+    renderer.on('clickNode', ({ node }) => focusNode(node));
+    renderer.on('enterNode', ({ node }) => {
+      hovered = node;
+      graph.setNodeAttribute(node, 'forceLabel', true);
+      const neighbors = new Set(graph.neighbors(node)); neighbors.add(node);
+      graph.forEachNode((id) => graph.setNodeAttribute(id, 'color', neighbors.has(id) ? colors[graph.getNodeAttribute(id, 'kind')] : '#99999933'));
+      graph.forEachEdge((id) => graph.setEdgeAttribute(id, 'color', graph.source(id) === node || graph.target(id) === node ? '#c86f4a' : '#99999918'));
+      renderer.refresh();
+    });
+    renderer.on('leaveNode', () => {
+      if (hovered) graph.setNodeAttribute(hovered, 'forceLabel', hovered === focusedNode);
+      hovered = null;
+      graph.forEachNode((id) => graph.setNodeAttribute(id, 'color', colors[graph.getNodeAttribute(id, 'kind')]));
+      graph.forEachEdge((id) => graph.setEdgeAttribute(id, 'color', '#99999955'));
+      renderer.refresh();
+    });
+    document.getElementById('graph-search').addEventListener('input', (ev) => {
+      const q = ev.target.value.trim().toLowerCase();
+      if (!q) return;
+      const hit = raw.nodes.find((x) => x.zh.toLowerCase().includes(q) || x.en.toLowerCase().includes(q));
+      if (hit) focusNode(hit.id);
+    });
+    for (const el of [start, end, ...document.querySelectorAll('.kind-filter')]) el.addEventListener('input', refresh);
+    refresh();
+    renderer.getCamera().setState({ x: 0.5, y: 0.5, ratio: 1, angle: 0 });
+    renderer.refresh();
+  </script>
+</BaseLayout>
+
+<style>
+.graph-head { display: flex; justify-content: space-between; gap: 2rem; align-items: flex-start; }
+.graph-controls { display: flex; flex-wrap: wrap; gap: 0.7rem; align-items: center; justify-content: flex-end; font-size: 0.85rem; max-width: 36rem; }
+.graph-controls input[type='search'] { padding: 0.45rem 0.7rem; border: 1px solid var(--line); border-radius: 0.5rem; background: var(--paper); color: var(--ink); }
+.graph-controls input[type='range'] { width: 7rem; }
+.graph-layout { display: grid; grid-template-columns: minmax(0, 1fr) 19rem; gap: 1rem; height: calc(100vh - 20rem); min-height: 560px; }
+#sigma-container { border: 1px solid var(--line); border-radius: 1rem; background: color-mix(in srgb, var(--paper) 92%, var(--ink) 2%); overflow: hidden; }
+#graph-side { border: 1px solid var(--line); border-radius: 1rem; padding: 1rem; overflow-y: auto; }
+#graph-count { color: var(--ink-faint); }
+@media (max-width: 800px) {
+  .graph-head, .graph-layout { display: block; }
+  .graph-controls { justify-content: flex-start; margin: 1rem 0; }
+  #sigma-container { height: 58vh; min-height: 420px; }
+  #graph-side { margin-top: 1rem; }
+}
+</style>

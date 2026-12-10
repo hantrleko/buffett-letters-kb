@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import data from '../../../../content/data/performance.json';
+const rows = data.rows;
+const payload = JSON.stringify(rows);
+---
+
+<BaseLayout title="伯克希尔业绩对照" description="伯克希尔每股市值变动与标普500含股息回报对照">
+  <div>
+    <h1 class="page-title">伯克希尔 vs. 标普500</h1>
+    <p class="lede">1965–2024 年伯克希尔每股市值变动与标普500（含股息）年度回报。数据来自 2024 年股东信。</p>
+    <div class="perf-cards">
+      <div><span>伯克希尔 CAGR</span><strong>{data.cagr.berkshire}%</strong></div>
+      <div><span>标普500 CAGR</span><strong>{data.cagr.sp500}%</strong></div>
+      <div><span>官方总增长</span><strong>{data.overall.berkshire.toLocaleString()}% vs. {data.overall.sp500.toLocaleString()}%</strong></div>
+    </div>
+    <h2>每年涨跌幅</h2>
+    <div id="annual-chart" class="chart" data-rows={payload}></div>
+    <h2>1964 年底投入 1 美元</h2>
+    <p class="note">累计财富曲线由逐年数据复算，可能与官方总增长率略有差异；官方 Overall Gain 为伯克希尔 {data.overall.berkshire.toLocaleString()}%、标普500 {data.overall.sp500.toLocaleString()}%。</p>
+    <div id="wealth-chart" class="chart"></div>
+  </div>
+  <script>
+    // @ts-nocheck
+    import { withBase } from '../../../lib/url';
+    import * as echarts from 'echarts/core';
+    import { BarChart, LineChart } from 'echarts/charts';
+    import { GridComponent, TooltipComponent, LegendComponent, DataZoomComponent } from 'echarts/components';
+    import { CanvasRenderer } from 'echarts/renderers';
+    echarts.use([BarChart, LineChart, GridComponent, TooltipComponent, LegendComponent, DataZoomComponent, CanvasRenderer]);
+    const rows = JSON.parse(document.getElementById('annual-chart').dataset.rows);
+    const years = rows.map((x) => x.year);
+    const isDark = () => document.documentElement.dataset.theme === 'dark' || (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches);
+    const palette = () => ({ text: isDark() ? '#d8d2c4' : '#39332a', line: isDark() ? '#575148' : '#ddd5c8', b: '#c86f4a', s: '#56718f' });
+    let charts = [];
+    function render() {
+      charts.forEach((x) => x.dispose());
+      const p = palette();
+      const base = { textStyle: { color: p.text }, tooltip: { trigger: 'axis' }, grid: { left: 55, right: 20, top: 42, bottom: 55 } };
+      const a = echarts.init(document.getElementById('annual-chart'));
+      a.setOption({ ...base, color: [p.b, p.s], legend: { textStyle: { color: p.text } }, xAxis: { type: 'category', data: years, axisLabel: { color: p.text } }, yAxis: { type: 'value', name: '%', axisLabel: { color: p.text }, splitLine: { lineStyle: { color: p.line } } }, dataZoom: [{ type: 'inside' }], series: [{ name: '伯克希尔', type: 'bar', data: rows.map((x) => x.berkshire) }, { name: '标普500', type: 'bar', data: rows.map((x) => x.sp500) }] });
+      a.on('click', (params) => { const year = years[params.dataIndex]; if (year >= 1977 && year <= 2024) location.href = withBase(`/buffett/letters/bh-${year}/`); });
+      let bw = 1, sw = 1;
+      const wealth = rows.map((x) => { bw *= 1 + x.berkshire / 100; sw *= 1 + x.sp500 / 100; return [x.year, bw, sw]; });
+      const w = echarts.init(document.getElementById('wealth-chart'));
+      w.setOption({ ...base, color: [p.b, p.s], legend: { textStyle: { color: p.text } }, xAxis: { type: 'category', data: years, axisLabel: { color: p.text } }, yAxis: { type: 'log', name: '美元（对数）', axisLabel: { color: p.text }, splitLine: { lineStyle: { color: p.line } } }, series: [{ name: '伯克希尔', type: 'line', data: wealth.map((x) => x[1]), showSymbol: false }, { name: '标普500', type: 'line', data: wealth.map((x) => x[2]), showSymbol: false }] });
+      charts = [a, w];
+    }
+    render();
+    new MutationObserver(render).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    addEventListener('resize', () => charts.forEach((x) => x.resize()));
+  </script>
+</BaseLayout>
+
+<style>
+.perf-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1.4rem 0 2rem; }
+.perf-cards div { border: 1px solid var(--line); border-radius: 0.9rem; padding: 1rem; background: color-mix(in srgb, var(--paper) 92%, var(--ink) 2%); }
+.perf-cards span { display: block; color: var(--ink-faint); font-size: 0.86rem; margin-bottom: 0.35rem; }
+.perf-cards strong { font-size: 1.3rem; }
+.chart { width: 100%; height: 24rem; margin: 0.5rem 0 2rem; border: 1px solid var(--line); border-radius: 0.9rem; }
+.note { color: var(--ink-faint); font-size: 0.9rem; }
+@media (max-width: 760px) {
+  .perf-cards { grid-template-columns: 1fr; }
+  .chart { height: 19rem; }
+}
+</style>

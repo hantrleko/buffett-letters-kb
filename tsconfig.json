@@ -1,0 +1,9 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "jsxImportSource": "react"
+  },
+  "include": [".astro/types.d.ts", "src/**/*", "astro.config.mjs", "scripts/**/*.mjs"],
+  "exclude": ["dist", "node_modules", "pipeline", "fate-app"]
+}

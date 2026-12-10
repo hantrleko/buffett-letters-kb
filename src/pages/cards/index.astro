@@ -1,0 +1,159 @@
+---
+// @ts-nocheck
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import concepts from '../../../content/entities/concepts.json';
+
+const enLetters = new Map((await getCollection('lettersEn')).map((x) => [x.data.id, x.data]));
+const zhLetters = new Map((await getCollection('lettersZh')).map((x) => [x.data.id, new Map(x.data.paragraphs.map((p: any) => [p.pid, p.text]))]));
+function countHits(text: string, probes: string[]) {
+  let n = 0;
+  for (const q of probes) n += (text.match(new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi')) || []).length;
+  return n;
+}
+const cards = (concepts as any[]).map((e) => {
+  const probes = [e.en, ...(e.aliases_en || [])];
+  const candidates = e.mentions.map((m: any) => {
+    const en = enLetters.get(m.letterId)?.paragraphs.find((p: any) => p.pid === m.pid)?.text || '';
+    const zh = zhLetters.get(m.letterId)?.get(m.pid) || '';
+    const text = zh || en;
+    return { ...m, en, zh, text, hits: countHits(en, probes), zhFirst: zh ? 1 : 0 };
+  }).filter((x) => x.text.length >= 80 && x.text.length <= 600);
+  candidates.sort((a, b) => b.zhFirst - a.zhFirst || b.hits - a.hits || b.text.length - a.text.length);
+  const quote = candidates[0];
+  return { id: e.id, zh: e.zh, en: e.en, summary: e.summary, quote: quote?.text || '', pid: quote?.pid || '', letterId: quote?.letterId || '' };
+});
+---
+
+<BaseLayout title="概念闪卡" description="用 Leitner 卡片复习巴菲特核心概念">
+  <h1 class="page-title">概念闪卡</h1>
+  <p class="lede">Leitner 5 盒制，间隔为 1、2、4、8、16 天。进度只保存在本地。</p>
+  <p><strong id="due-count">0</strong> 张今日待复习</p>
+  <div id="flashcard" class="flashcard">
+    <div class="flip-inner">
+      <div id="card-front" class="card-face card-front" role="button" tabindex="0" aria-label="翻转卡片">
+        <h2 id="card-zh"></h2>
+        <p id="card-en" class="en-font"></p>
+        <span id="flip" class="flip-hint">点击翻面</span>
+      </div>
+      <div id="card-back" class="card-face card-back">
+        <h2><span id="card-back-zh"></span> <span id="card-back-en" class="en-font"></span></h2>
+        <p id="card-summary"></p>
+        <blockquote id="card-quote"></blockquote>
+        <a id="card-link" href="#">出处</a>
+        <div class="grade-buttons"><button id="remember">记得</button><button id="forget">忘了</button></div>
+      </div>
+    </div>
+  </div>
+  <script type="application/json" id="cards-data" set:html={JSON.stringify(cards)}></script>
+  <script>
+    // @ts-nocheck
+    import { withBase } from '../../lib/url';
+    import { getCards, saveCard } from '../../lib/store';
+    const cards = JSON.parse(document.getElementById('cards-data').textContent);
+    const states = new Map((await getCards()).map((x) => [x.entityId, x]));
+    const day = 86400000;
+    const intervals = [1, 2, 4, 8, 16];
+    let queue = [];
+    function rebuild() {
+      const now = Date.now();
+      queue = cards.filter((x) => (states.get(x.id)?.due ?? 0) <= now).sort((a, b) => (states.get(a.id)?.due ?? 0) - (states.get(b.id)?.due ?? 0));
+      document.getElementById('due-count').textContent = String(queue.length);
+    }
+    const flashcard = document.getElementById('flashcard');
+    const front = document.getElementById('card-front');
+    function show() {
+      rebuild();
+      const c = queue[0];
+      flashcard.classList.remove('flipped');
+      if (!c) {
+        document.getElementById('card-zh').textContent = '今日复习完成';
+        document.getElementById('card-en').textContent = '';
+        document.getElementById('flip').hidden = true;
+        return;
+      }
+      document.getElementById('flip').hidden = false;
+      document.getElementById('card-zh').textContent = c.zh;
+      document.getElementById('card-en').textContent = c.en;
+      document.getElementById('card-back-zh').textContent = c.zh;
+      document.getElementById('card-back-en').textContent = c.en;
+      document.getElementById('card-summary').textContent = c.summary;
+      document.getElementById('card-quote').textContent = c.quote || '该概念在当前语料中没有直接命中的代表段落。';
+      document.getElementById('card-link').href = withBase(c.quote ? `/buffett/letters/${c.letterId}/#${c.pid}` : `/buffett/concepts/${c.id}/`);
+    }
+    function flipCard() { flashcard.classList.add('flipped'); }
+    front.addEventListener('click', flipCard);
+    front.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); flipCard(); } });
+    async function grade(ok) {
+      const c = queue[0]; if (!c) return;
+      const old = states.get(c.id);
+      const box = ok ? Math.min(5, (old?.box || 0) + 1) : 1;
+      const due = Date.now() + intervals[box - 1] * day;
+      const item = { entityId: c.id, box, due, updatedAt: Date.now() };
+      await saveCard(item); states.set(c.id, item); show();
+    }
+    document.getElementById('remember').addEventListener('click', () => grade(true));
+    document.getElementById('forget').addEventListener('click', () => grade(false));
+    show();
+  </script>
+</BaseLayout>
+
+<style>
+.flashcard {
+  position: relative;
+  max-width: 760px;
+  min-height: 430px;
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+  background: color-mix(in srgb, var(--paper) 90%, var(--accent) 3%);
+  perspective: 1200px;
+  overflow: hidden;
+}
+.flip-inner {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: transform 560ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.flashcard.flipped .flip-inner { transform: rotateY(180deg); }
+.card-face {
+  position: absolute;
+  inset: 0;
+  padding: 2rem;
+  overflow-y: auto;
+  backface-visibility: hidden;
+}
+.card-front {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+}
+.card-front h2 { font-size: clamp(3rem, 8vw, 5rem); margin: 0; }
+.card-front .en-font { color: var(--ink-faint); font-size: 1.35rem; margin-top: 0.6rem; }
+.flip-hint {
+  display: inline-block;
+  margin-top: 2rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  color: var(--ink-faint);
+  font-size: 0.9rem;
+}
+.card-back { transform: rotateY(180deg); }
+.card-back h2 { font-size: 1.7rem; margin: 0 0 1rem; }
+.card-back h2 .en-font { color: var(--ink-faint); font-size: 1rem; font-weight: 400; }
+.flashcard button { border: 1px solid var(--line); border-radius: 999px; padding: 0.55rem 1rem; margin: 0.8rem 0.4rem 0 0; background: var(--paper); color: var(--ink); }
+.flashcard blockquote { border-left: 3px solid var(--accent); padding-left: 1rem; color: var(--ink-soft); }
+.grade-buttons { margin-top: 1rem; }
+#card-link { color: var(--accent); }
+@media (prefers-reduced-motion: reduce) {
+  .flip-inner { transition: none; }
+}
+@media (max-width: 640px) {
+  .flashcard { min-height: 500px; }
+  .card-face { padding: 1.3rem; }
+}
+</style>

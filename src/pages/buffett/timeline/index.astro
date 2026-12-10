@@ -1,0 +1,40 @@
+---
+import { withBase } from '../../../lib/url';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import companies from '../../../../content/entities/companies.json';
+const years = Array.from({ length: 48 }, (_, i) => 1977 + i);
+const rows = (companies as any[]).slice().filter((x) => x.letterCount > 0).sort((a, b) => b.letterCount - a.letterCount).slice(0, 40).sort((a, b) => (a.firstYear || 9999) - (b.firstYear || 9999) || b.letterCount - a.letterCount);
+const max = Math.max(...rows.flatMap((x) => Object.values(x.byYear).map(Number)));
+---
+
+<BaseLayout title="公司出场时间轴" description="伯克希尔股东信中公司提及时间轴">
+  <div>
+    <h1 class="page-title">公司出场时间轴</h1>
+    <p class="lede">纵轴按首次出现年份排序，取出现信件数最多的前 40 家公司。这里统计的是“在信中的提及”，并不代表持仓。</p>
+    <div class="timeline-wrap">
+      <div class="timeline-grid" style={`--years:${years.length}`}>
+        <span class="timeline-corner"></span>
+        {years.map((y) => <b>{y}</b>)}
+        {rows.map((x: any) => (
+          <>
+            <a class="timeline-name" href={withBase(`/buffett/companies/${x.id}/`)}>{x.zh}</a>
+            {years.map((y) => {
+              const n = Number(x.byYear[String(y)] || 0);
+              return n ? <a class="timeline-cell" href={withBase(`/buffett/companies/${x.id}/#y${y}`)} title={`${x.zh} · ${y} · ${n} 段`} style={`opacity:${0.25 + 0.75 * n / max}`}>{n}</a> : <span class="timeline-cell empty"></span>;
+            })}
+          </>
+        ))}
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+.timeline-wrap { overflow-x: auto; padding-bottom: 1rem; }
+.timeline-grid { display: grid; grid-template-columns: 11rem repeat(var(--years), 2rem); gap: 3px; align-items: center; min-width: 108rem; font-size: 0.76rem; }
+.timeline-grid > b { writing-mode: vertical-rl; justify-self: center; color: var(--ink-faint); font-weight: 400; }
+.timeline-corner { display: block; }
+.timeline-name { color: var(--ink); text-decoration: none; padding-right: 0.7rem; white-space: nowrap; }
+.timeline-cell { display: grid; place-items: center; width: 1.75rem; height: 1.45rem; border-radius: 0.25rem; background: var(--accent); color: white; text-decoration: none; font-size: 0.66rem; }
+.timeline-cell.empty { background: color-mix(in srgb, var(--line) 30%, transparent); }
+</style>

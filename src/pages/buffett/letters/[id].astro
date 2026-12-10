@@ -1,0 +1,340 @@
+---
+import { withBase } from '../../../lib/url';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ModeButtons from '../../../components/ModeButtons';
+import conceptsData from '../../../../content/entities/concepts.json';
+import companiesData from '../../../../content/entities/companies.json';
+import peopleData from '../../../../content/entities/people.json';
+import paraEntitiesData from '../../../../content/entities/para_index.json';
+
+export async function getStaticPaths() {
+  const letters = (await getCollection('lettersEn')).sort((a, b) => a.data.year - b.data.year);
+  const translations = await getCollection('lettersZh');
+  const zhMap = new Map(translations.map((entry) => [entry.data.id, entry.data]));
+  return letters.map((entry, index) => ({
+    params: { id: entry.data.id },
+    props: {
+      letter: entry.data,
+      zh: zhMap.get(entry.data.id),
+      prev: index > 0 ? letters[index - 1].data : undefined,
+      next: index < letters.length - 1 ? letters[index + 1].data : undefined,
+    },
+  }));
+}
+
+const { letter, zh, prev, next } = Astro.props;
+const rawZhMap = new Map<string, { text: string; src?: string }>((zh?.paragraphs ?? []).map((p: { pid: string; text: string; src?: string }) => [p.pid, p]));
+const zhMap = new Map<string, string>();
+const zhSrcMap = new Map<string, string>();
+for (const p of letter.paragraphs) {
+  const row = rawZhMap.get(p.pid);
+  const value = p.type === 'table' ? (row?.text?.trim() ? row.text : '') : (row?.text?.trim() ?? '');
+  zhMap.set(p.pid, value && value !== '[待译]' ? value : '');
+  if (value && value !== '[待译]' && row?.src) zhSrcMap.set(p.pid, row.src);
+}
+const headings = letter.paragraphs.filter((p: { type: string }) => p.type === 'h');
+const hasZh = Boolean(zh);
+const entityFiles = [
+  ...(conceptsData as any[]).map((x) => ({ ...x, kind: 'concepts' })),
+  ...(companiesData as any[]).map((x) => ({ ...x, kind: 'companies' })),
+  ...(peopleData as any[]).map((x) => ({ ...x, kind: 'people' })),
+];
+const paraEntities = paraEntitiesData as Record<string, string[]>;
+const entityById = new Map(entityFiles.map((x: any) => [x.id, x]));
+const entityCount = new Map<string, number>();
+for (const p of letter.paragraphs) for (const id of paraEntities[p.pid] ?? []) entityCount.set(id, (entityCount.get(id) ?? 0) + 1);
+const topEntities = [...entityCount.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12).map(([id]) => entityById.get(id)).filter(Boolean);
+const escapeHtml = (value: string) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+const renderCjkTable = (value: string) => escapeHtml(value).replace(/[\u3400-\u9fff\uff00-\uffef]/gu, (ch) => `<span class="cjk2">${ch}</span>`);
+---
+
+<BaseLayout title={`${letter.year} 年致股东信 | 巴菲特知识库`} description={letter.title}>
+  <div class="reader-progress" aria-hidden="true"><span id="reader-progress-bar"></span></div>
+  <div class="reader-layout" data-mode="side">
+    <aside class="reader-aside" aria-label="信件目录">
+      <div class="eyebrow">目录</div>
+      {headings.length > 0 ? (
+        <nav>
+          {headings.map((p: { pid: string; text: string }) => (
+            <a href={`#${p.pid}`}>
+              <span class="toc-en">{p.text}</span>
+              <span class="toc-zh">{zhMap.get(p.pid) || p.text}</span>
+            </a>
+          ))}
+        </nav>
+      ) : <p>本信未识别出小节标题。</p>}
+    </aside>
+
+    <article class="reader-main reader-shell flash-target" class:list={[!hasZh && 'no-zh']} data-mode="side" data-year={letter.year} data-letter-id={letter.id}>
+      <header class="reader-header">
+        <div class="eyebrow">Berkshire Hathaway · {letter.year}</div>
+        <h1>{letter.year} 年致股东信</h1>
+        <div class="reader-meta">
+          <span class="en-font">{letter.title}</span>
+          {letter.date && <span>{letter.date}</span>}
+          <span>{letter.paragraphs.length} 段</span>
+          <a href={letter.sourceUrl} target="_blank" rel="noreferrer">英文原始来源 ↗</a>
+          {!hasZh && <span class="translation-badge">翻译中</span>}
+        </div>
+        {topEntities.length > 0 && (
+          <div class="letter-entities">
+            <span>本信涉及</span>
+            {topEntities.map((x: any) => <a class="entity-chip" href={withBase(`/buffett/${x.kind}/${x.id}/`)}>{x.zh}</a>)}
+          </div>
+        )}
+      </header>
+
+      <div class="mode-toolbar" aria-label="阅读模式">
+        <ModeButtons client:load />
+        {!hasZh && <div class="pending-note">本信中文翻译中，当前自动显示英文原文。</div>}
+      </div>
+      <div id="resume-banner" hidden><span>继续阅读上次位置</span><button type="button">跳转</button></div>
+
+      <div class="letter-body" data-pagefind-body>
+        {letter.paragraphs.map((p: { pid: string; type: string; text: string }) => {
+          const zhText = zhMap.get(p.pid) ?? '';
+          const missingZh = hasZh && !zhText;
+          const zhDisplay = zhText || p.text;
+          const sameTable = p.type === 'table' && zhDisplay === p.text;
+          const chips = (paraEntities[p.pid] ?? []).map((id) => entityById.get(id)).filter(Boolean);
+          return (
+            <section class={`para-row${missingZh ? ' missing-zh' : ''}`} data-type={p.type} data-pid={p.pid}>
+              <h3 class="pid-heading" id={p.pid}>{p.pid}</h3>
+              {missingZh && <span class="untranslated-badge">未译</span>}
+              {p.type === 'table' ? (
+                <pre class="para-text en-text table-text">{p.text}</pre>
+              ) : (
+                <p class="para-text en-text">{p.text}</p>
+              )}
+              {hasZh && !sameTable && (p.type === 'table' ? (
+                <pre class="para-text zh-text table-text" set:html={renderCjkTable(zhDisplay)}></pre>
+              ) : (
+                <p class="para-text zh-text">{zhDisplay}{zhText && zhSrcMap.get(p.pid) === 'youdao' && <span class="mt-badge" title="有道机器翻译初稿，待润色">机翻</span>}</p>
+              ))}
+              {chips.length > 0 && (
+                <div class="para-entities" data-pagefind-ignore aria-label="本段涉及的实体">
+                  {chips.map((x: any) => <a class="entity-chip para-entity-chip" href={withBase(`/buffett/${x.kind}/${x.id}/`)} title={x.en}>{x.zh}</a>)}
+                </div>
+              )}
+              <div class="para-actions" data-pagefind-ignore aria-label="段落操作">
+                <div class="action-menu highlight-menu">
+                  <button class="copy-button action-toggle" type="button" aria-expanded="false">高亮▾</button>
+                  <div class="action-dropdown" role="menu">
+                    <button class="copy-button hl-button" data-color="yellow" type="button" title="黄色高亮">黄色</button>
+                    <button class="copy-button hl-button" data-color="green" type="button" title="绿色高亮">绿色</button>
+                    <button class="copy-button hl-button" data-color="pink" type="button" title="粉色高亮">粉色</button>
+                    <button class="copy-button hl-clear" type="button" title="取消高亮">取消</button>
+                  </div>
+                </div>
+                <button class="copy-button note-button" type="button" title="写笔记">笔记</button>
+                <div class="action-menu more-menu">
+                  <button class="copy-button action-toggle" type="button" aria-expanded="false">更多▾</button>
+                  <div class="action-dropdown" role="menu">
+                    <button class="copy-button bookmark-button" type="button" title="收藏">收藏</button>
+                    <button class="copy-button copy-quote" type="button" title="复制带出处的引用" aria-label="复制带出处的引用">复制引用</button>
+                    <button class="copy-button copy-link" type="button" title="复制段落链接" aria-label="复制段落链接">复制链接</button>
+                  </div>
+                </div>
+              </div>
+              <div class="note-editor" data-pagefind-ignore hidden><textarea placeholder="写一点笔记，会自动保存"></textarea></div>
+            </section>
+          );
+        })}
+      </div>
+
+      <nav class="reader-nav" aria-label="上一封和下一封">
+        <span>{prev && <a href={withBase(`/buffett/letters/${prev.id}/`)}>← {prev.year} 年</a>}</span>
+        <a href={withBase('/buffett/letters/')}>返回总览</a>
+        <span>{next && <a href={withBase(`/buffett/letters/${next.id}/`)}>{next.year} 年 →</a>}</span>
+      </nav>
+    </article>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const shell = document.querySelector('.reader-shell');
+      const layout = document.querySelector('.reader-layout');
+      if (!(shell instanceof HTMLElement)) return;
+      const progress = document.getElementById('reader-progress-bar');
+      const storedMode = localStorage.getItem('buffett-reader-mode');
+      const mode = ['zh', 'en', 'side'].includes(storedMode || '') ? storedMode : 'side';
+      shell.dataset.mode = mode;
+      if (layout instanceof HTMLElement) layout.dataset.mode = mode;
+
+      for (const button of shell.querySelectorAll('.mode-button')) {
+        button.addEventListener('click', () => {
+          const nextMode = button.getAttribute('data-mode') || 'side';
+          shell.dataset.mode = nextMode;
+          if (layout instanceof HTMLElement) layout.dataset.mode = nextMode;
+          localStorage.setItem('buffett-reader-mode', nextMode);
+        });
+      }
+
+      const copyText = async (text) => {
+        if (navigator.clipboard?.writeText) {
+          await navigator.clipboard.writeText(text);
+          return;
+        }
+        const area = document.createElement('textarea');
+        area.value = text;
+        document.body.appendChild(area);
+        area.select();
+        const legacyCopy = Reflect.get(document, 'execCommand');
+        if (typeof legacyCopy === 'function') legacyCopy.call(document, 'copy');
+        area.remove();
+      };
+
+      const showCopied = (button) => {
+        const old = button.textContent;
+        button.textContent = '✓';
+        setTimeout(() => { button.textContent = old; }, 900);
+      };
+
+      for (const button of shell.querySelectorAll('.copy-link')) {
+        button.addEventListener('click', async () => {
+          const row = button.closest('.para-row');
+          if (!row) return;
+          const url = new URL(window.location.href);
+          url.hash = row.dataset.pid;
+          await copyText(url.toString());
+          showCopied(button);
+          button.closest('.action-menu')?.classList.remove('open');
+        });
+      }
+
+      for (const button of shell.querySelectorAll('.copy-quote')) {
+        button.addEventListener('click', async () => {
+          const row = button.closest('.para-row');
+          if (!row) return;
+          const activeMode = shell.dataset.mode || 'side';
+          const zh = row.querySelector('.zh-text')?.textContent?.trim();
+          const en = row.querySelector('.en-text')?.textContent?.trim() || '';
+          const text = activeMode === 'en' ? en : (zh || en);
+          const url = new URL(window.location.href);
+          url.hash = row.dataset.pid;
+          const quote = `“${text}” —— 巴菲特《${shell.dataset.year}年致股东信》 ${url.toString()}`;
+          await copyText(quote);
+          showCopied(button);
+          button.closest('.action-menu')?.classList.remove('open');
+        });
+      }
+
+      const activateHash = () => {
+        const id = decodeURIComponent(window.location.hash.slice(1));
+        if (!id) return;
+        const target = document.getElementById(id);
+        if (!target) return;
+        setTimeout(() => {
+          const row = target.closest('.para-row') || target;
+          row.scrollIntoView({ block: 'center' });
+          row.classList.remove('flash');
+          requestAnimationFrame(() => row.classList.add('flash'));
+        }, 80);
+      };
+      activateHash();
+      window.addEventListener('hashchange', activateHash);
+
+      const updateProgress = () => {
+        if (!progress) return;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+        progress.style.width = `${ratio * 100}%`;
+      };
+      updateProgress();
+      document.addEventListener('scroll', updateProgress, { passive: true });
+    })();
+  </script>
+  <script>
+    // @ts-nocheck
+    import { getHighlights, saveHighlight, removeHighlight, toggleBookmark, getProgress, saveProgress } from '../../../lib/store';
+    const shell = document.querySelector('.reader-shell');
+    const letterId = shell?.dataset.letterId;
+    const rows = [...document.querySelectorAll('.para-row')];
+    const total = rows.length;
+    document.addEventListener('click', (ev) => {
+      const toggle = ev.target.closest?.('.action-toggle');
+      if (toggle) {
+        const menu = toggle.closest('.action-menu');
+        const open = menu.classList.contains('open');
+        document.querySelectorAll('.action-menu.open').forEach((x) => { x.classList.remove('open'); x.querySelector('.action-toggle')?.setAttribute('aria-expanded', 'false'); });
+        if (!open) { menu.classList.add('open'); toggle.setAttribute('aria-expanded', 'true'); }
+        return;
+      }
+      if (!ev.target.closest?.('.action-menu')) {
+        document.querySelectorAll('.action-menu.open').forEach((x) => { x.classList.remove('open'); x.querySelector('.action-toggle')?.setAttribute('aria-expanded', 'false'); });
+      }
+    });
+    const closeMenus = (row) => row.querySelectorAll('.action-menu.open').forEach((x) => { x.classList.remove('open'); x.querySelector('.action-toggle')?.setAttribute('aria-expanded', 'false'); });
+    const textOf = (row) => (row.querySelector('.zh-text')?.textContent || row.querySelector('.en-text')?.textContent || '').trim().slice(0, 800);
+    const highlights = new Map((await getHighlights()).map((x) => [x.pid, x]));
+    function paint(row) {
+      const h = highlights.get(row.dataset.pid);
+      row.classList.remove('hl-yellow', 'hl-green', 'hl-pink');
+      if (h) row.classList.add(`hl-${h.color}`);
+      const area = row.querySelector('.note-editor textarea');
+      if (area) area.value = h?.note || '';
+    }
+    for (const row of rows) {
+      paint(row);
+      row.querySelectorAll('.hl-button').forEach((button) => button.addEventListener('click', async () => {
+        const color = button.dataset.color;
+        const old = highlights.get(row.dataset.pid);
+        if (old?.color === color) {
+          await removeHighlight(row.dataset.pid); highlights.delete(row.dataset.pid);
+        } else {
+          const item = { ...(old || {}), pid: row.dataset.pid, letterId, color, text: textOf(row) };
+          await saveHighlight(item); highlights.set(row.dataset.pid, { ...item, createdAt: old?.createdAt || Date.now(), updatedAt: Date.now() });
+        }
+        paint(row);
+        closeMenus(row);
+      }));
+      row.querySelector('.hl-clear')?.addEventListener('click', async () => {
+        await removeHighlight(row.dataset.pid);
+        highlights.delete(row.dataset.pid);
+        paint(row);
+        closeMenus(row);
+      });
+      row.querySelector('.note-button')?.addEventListener('click', () => {
+        const ed = row.querySelector('.note-editor'); ed.hidden = !ed.hidden; ed.querySelector('textarea')?.focus();
+      });
+      const saveNote = async (ev) => {
+        const note = ev.target.value.trim();
+        const old = highlights.get(row.dataset.pid);
+        const item = { ...(old || {}), pid: row.dataset.pid, letterId, color: old?.color || 'yellow', note, text: textOf(row) };
+        await saveHighlight(item); highlights.set(row.dataset.pid, { ...item, createdAt: old?.createdAt || Date.now(), updatedAt: Date.now() }); paint(row);
+      };
+      const noteArea = row.querySelector('.note-editor textarea');
+      let noteTimer;
+      noteArea?.addEventListener('input', (ev) => { clearTimeout(noteTimer); noteTimer = setTimeout(() => saveNote(ev), 500); });
+      noteArea?.addEventListener('change', saveNote);
+      row.querySelector('.bookmark-button')?.addEventListener('click', async () => {
+        await toggleBookmark({ pid: row.dataset.pid, letterId, title: row.querySelector('.zh-text')?.textContent?.slice(0, 80) });
+        closeMenus(row);
+      });
+    }
+
+    const progressRows = await getProgress();
+    const saved = progressRows.find((x) => x.letterId === letterId);
+    const banner = document.getElementById('resume-banner');
+    if (saved && !saved.done && saved.percent > 0.05 && saved.percent < 0.95 && document.getElementById(saved.lastPid)) {
+      banner.hidden = false;
+      banner.querySelector('button').addEventListener('click', () => document.getElementById(saved.lastPid).scrollIntoView({ block: 'center' }));
+    }
+    let visiblePid = rows[0]?.dataset.pid || '';
+    const indexes = new Map(rows.map((x, i) => [x.dataset.pid, i]));
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) if (entry.isIntersecting) visiblePid = entry.target.dataset.pid;
+      const idx = indexes.get(visiblePid) ?? 0;
+      const percent = total ? (idx + 1) / total : 0;
+      const done = window.innerHeight + scrollY >= document.documentElement.scrollHeight - 80;
+      saveProgress({ letterId, lastPid: visiblePid, percent: done ? 1 : percent, readAt: Date.now(), done });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+    rows.forEach((x) => observer.observe(x));
+    addEventListener('scroll', () => {
+      if (window.innerHeight + scrollY >= document.documentElement.scrollHeight - 80) {
+        saveProgress({ letterId, lastPid: rows.at(-1)?.dataset.pid || visiblePid, percent: 1, readAt: Date.now(), done: true });
+      }
+    }, { passive: true });
+  </script>
+</BaseLayout>

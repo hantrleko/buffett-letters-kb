@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const letters = await getCollection('lettersEn');
+const titles = Object.fromEntries(letters.map((x) => [x.data.id, `${x.data.year} 年致股东信`]));
+---
+
+<BaseLayout title="我的笔记" description="本地保存的高亮、笔记和收藏">
+  <h1 class="page-title">我的笔记</h1>
+  <p class="lede">高亮、笔记、收藏和进度都只保存在当前浏览器中。</p>
+  <div class="notes-toolbar">
+    <select id="letter-filter"><option value="">全部信件</option>{letters.map((x) => <option value={x.data.id}>{x.data.year}</option>)}</select>
+    <select id="color-filter"><option value="">全部颜色</option><option value="yellow">黄色</option><option value="green">绿色</option><option value="pink">粉色</option></select>
+    <button id="export-json">导出 JSON</button><button id="export-md">导出 Markdown</button><label class="import-label">导入 JSON<input id="import-json" type="file" accept="application/json" hidden /></label>
+  </div>
+  <h2>高亮与笔记</h2>
+  <div id="notes-list"></div>
+  <h2>收藏</h2>
+  <div id="bookmarks-list"></div>
+  <script type="application/json" id="letter-titles" set:html={JSON.stringify(titles)}></script>
+  <script>
+    // @ts-nocheck
+    import { withBase } from '../../lib/url';
+    import { getHighlights, getBookmarks, exportAll, importAll, exportMarkdown } from '../../lib/store';
+    const titles = JSON.parse(document.getElementById('letter-titles').textContent);
+    const list = document.getElementById('notes-list');
+    const bm = document.getElementById('bookmarks-list');
+    const lf = document.getElementById('letter-filter');
+    const cf = document.getElementById('color-filter');
+    function link(x) { return withBase(`/buffett/letters/${x.letterId}/#${x.pid}`); }
+    function esc(x) { return String(x ?? '').replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch])); }
+    async function render() {
+      const rows = (await getHighlights()).sort((a, b) => b.updatedAt - a.updatedAt).filter((x) => (!lf.value || x.letterId === lf.value) && (!cf.value || x.color === cf.value));
+      list.innerHTML = rows.length ? rows.map((x) => `<article class="note-card hl-${esc(x.color)}"><div><a href="${esc(link(x))}">${esc(titles[x.letterId] || x.letterId)} · ${esc(x.pid)}</a><small>${new Date(x.updatedAt).toLocaleString()}</small></div><blockquote>${esc(x.text)}</blockquote>${x.note ? `<p class="note-text">${esc(x.note)}</p>` : ''}</article>`).join('') : '<p>还没有高亮或笔记。</p>';
+      const books = await getBookmarks();
+      bm.innerHTML = books.length ? books.map((x) => `<p><a href="${esc(x.pid ? link(x) : withBase(`/buffett/letters/${x.letterId}/`))}">${esc(titles[x.letterId] || x.letterId)}${x.pid ? ' · ' + esc(x.pid) : ''}</a></p>`).join('') : '<p>还没有收藏。</p>';
+    }
+    function download(name, text, type) { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); URL.revokeObjectURL(a.href); }
+    document.getElementById('export-json').addEventListener('click', async () => download('buffett-notes.json', JSON.stringify(await exportAll(), null, 2), 'application/json'));
+    document.getElementById('export-md').addEventListener('click', async () => download('buffett-notes.md', await exportMarkdown(titles), 'text/markdown'));
+    document.getElementById('import-json').addEventListener('change', async (ev) => {
+      const file = ev.target.files[0]; if (!file) return;
+      await importAll(JSON.parse(await file.text())); await render();
+    });
+    lf.addEventListener('change', render); cf.addEventListener('change', render);
+    await render();
+  </script>
+</BaseLayout>
+
+<style>
+.notes-toolbar { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.4rem 0 2rem; }
+.notes-toolbar select, .notes-toolbar button, .import-label { border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); padding: 0.42rem 0.85rem; font: inherit; }
+.note-card { border: 1px solid var(--line); border-radius: 0.8rem; padding: 1rem; margin: 0 0 1rem; }
+.note-card blockquote { margin: 0.7rem 0; color: var(--ink-soft); }
+.note-card small { margin-left: 0.7rem; color: var(--ink-faint); }
+.note-text { border-top: 1px dashed var(--line); padding-top: 0.7rem; }
+</style>

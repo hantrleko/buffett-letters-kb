@@ -1,0 +1,1245 @@
+{
+  "version": 1,
+  "rules": [
+    "Berkshire 首次出现译为“伯克希尔·哈撒韦”，此后译为“伯克希尔”。",
+    "Charlie 译为“查理”，正式称呼 Charlie Munger 译为“查理·芒格”；指代人物索引时统一用“芒格”。",
+    "保留巴菲特的口语化与幽默，不要书面化成公文腔；第一人称用“我”“我们”，读者称“各位股东”。",
+    "金额保留原单位并换算格式：$1.2 billion → 12亿美元；$450 million → 4.5亿美元；$3,000 → 3,000美元。",
+    "公司首次出现时附英文原名，如“喜诗糖果（See's Candies）”，此后只用中文名。",
+    "表格段落（type=table）不翻译数字，只翻译表头和行标签，保持列对齐。",
+    "引用的书名、诗句、谚语采用通行中译；没有通行译法时直译并保留原文于括号中。"
+  ],
+  "terms": [
+    {
+      "id": "intrinsic-value",
+      "category": "concept",
+      "en": "intrinsic value",
+      "zh": "内在价值",
+      "zh_alt": [
+        "内在商业价值"
+      ],
+      "aliases_en": [
+        "intrinsic business value"
+      ]
+    },
+    {
+      "id": "book-value",
+      "category": "concept",
+      "en": "book value",
+      "zh": "账面价值",
+      "zh_alt": [
+        "净资产",
+        "净值"
+      ],
+      "aliases_en": [
+        "book value per share",
+        "net worth"
+      ]
+    },
+    {
+      "id": "moat",
+      "category": "concept",
+      "en": "moat",
+      "zh": "护城河",
+      "aliases_en": [
+        "economic moat",
+        "economic castle"
+      ]
+    },
+    {
+      "id": "circle-of-competence",
+      "category": "concept",
+      "en": "circle of competence",
+      "zh": "能力圈",
+      "aliases_en": []
+    },
+    {
+      "id": "mr-market",
+      "category": "concept",
+      "en": "Mr. Market",
+      "zh": "市场先生",
+      "aliases_en": []
+    },
+    {
+      "id": "margin-of-safety",
+      "category": "concept",
+      "en": "margin of safety",
+      "zh": "安全边际",
+      "aliases_en": []
+    },
+    {
+      "id": "float",
+      "category": "concept",
+      "en": "float",
+      "zh": "浮存金",
+      "aliases_en": [
+        "insurance float"
+      ],
+      "note": "保险语境下一律译“浮存金”，不要译“浮存资金”或“浮动资金”"
+    },
+    {
+      "id": "underwriting-discipline",
+      "category": "concept",
+      "en": "underwriting discipline",
+      "zh": "承保纪律",
+      "aliases_en": [
+        "underwriting standards"
+      ],
+      "note": "underwriting profit/loss/combined ratio 见 term 条目，不要译成“承保纪律”"
+    },
+    {
+      "id": "look-through-earnings",
+      "category": "concept",
+      "en": "look-through earnings",
+      "zh": "透视盈余",
+      "aliases_en": []
+    },
+    {
+      "id": "retained-earnings",
+      "category": "concept",
+      "en": "retained earnings",
+      "zh": "留存收益",
+      "zh_alt": [
+        "未分配收益",
+        "未分配利润",
+        "未分配盈余",
+        "留存利润"
+      ],
+      "aliases_en": [
+        "undistributed earnings",
+        "retained-earnings"
+      ]
+    },
+    {
+      "id": "owner-earnings",
+      "category": "concept",
+      "en": "owner earnings",
+      "zh": "所有者收益",
+      "aliases_en": []
+    },
+    {
+      "id": "capital-allocation",
+      "category": "concept",
+      "en": "capital allocation",
+      "zh": "资本配置",
+      "aliases_en": [
+        "allocation of capital",
+        "capital-allocation"
+      ]
+    },
+    {
+      "id": "buybacks",
+      "category": "concept",
+      "en": "repurchase",
+      "zh": "回购",
+      "aliases_en": [
+        "buyback",
+        "buybacks",
+        "share repurchases"
+      ]
+    },
+    {
+      "id": "dividends",
+      "category": "concept",
+      "en": "dividend",
+      "zh": "股息",
+      "aliases_en": [
+        "dividends"
+      ],
+      "zh_alt": [
+        "分红"
+      ]
+    },
+    {
+      "id": "goodwill",
+      "category": "concept",
+      "en": "goodwill",
+      "zh": "商誉",
+      "aliases_en": [
+        "economic goodwill",
+        "accounting goodwill"
+      ],
+      "note": "economic goodwill 经济商誉；accounting goodwill 会计商誉"
+    },
+    {
+      "id": "franchise",
+      "category": "concept",
+      "en": "franchise",
+      "zh": "特许经营权",
+      "aliases_en": [
+        "economic franchise"
+      ],
+      "note": "与 business（普通企业）对举时译“特许经营企业”"
+    },
+    {
+      "id": "competitive-advantage",
+      "category": "concept",
+      "en": "competitive advantage",
+      "zh": "竞争优势",
+      "aliases_en": [
+        "durable competitive advantage"
+      ]
+    },
+    {
+      "id": "compounding",
+      "category": "concept",
+      "en": "compounding",
+      "zh": "复利",
+      "zh_alt": [
+        "复合",
+        "年复合",
+        "复增"
+      ],
+      "aliases_en": [
+        "compound interest",
+        "compounded"
+      ]
+    },
+    {
+      "id": "leverage",
+      "category": "concept",
+      "en": "leverage",
+      "zh": "杠杆",
+      "zh_alt": [
+        "借款",
+        "借来的钱",
+        "借贷",
+        "举债",
+        "负债"
+      ],
+      "aliases_en": [
+        "borrowed money",
+        "debt"
+      ]
+    },
+    {
+      "id": "derivatives",
+      "category": "concept",
+      "en": "derivatives",
+      "zh": "衍生品",
+      "aliases_en": [
+        "derivative"
+      ],
+      "note": "名句 financial weapons of mass destruction 译“金融大规模杀伤性武器”"
+    },
+    {
+      "id": "inflation",
+      "category": "concept",
+      "en": "inflation",
+      "zh": "通货膨胀",
+      "zh_alt": [
+        "通胀"
+      ],
+      "aliases_en": []
+    },
+    {
+      "id": "efficient-market",
+      "category": "concept",
+      "en": "efficient market theory",
+      "zh": "有效市场理论",
+      "aliases_en": [
+        "efficient market hypothesis",
+        "EMT"
+      ]
+    },
+    {
+      "id": "arbitrage",
+      "category": "concept",
+      "en": "arbitrage",
+      "zh": "套利",
+      "aliases_en": [
+        "workouts",
+        "risk arbitrage"
+      ],
+      "note": "合伙人信中的 workouts 译“套利类（Workouts）”"
+    },
+    {
+      "id": "diversification",
+      "category": "concept",
+      "en": "diversification",
+      "zh": "分散投资",
+      "zh_alt": [
+        "多元化",
+        "分散"
+      ],
+      "aliases_en": [
+        "diversify",
+        "diversified"
+      ]
+    },
+    {
+      "id": "concentration",
+      "category": "concept",
+      "en": "concentration",
+      "zh": "集中投资",
+      "zh_alt": [
+        "集中"
+      ],
+      "aliases_en": [
+        "focus investing",
+        "concentrated"
+      ]
+    },
+    {
+      "id": "long-term-holding",
+      "category": "concept",
+      "en": "our favorite holding period is forever",
+      "zh": "长期持有",
+      "zh_alt": [
+        "持有期"
+      ],
+      "aliases_en": [
+        "holding period",
+        "permanent holdings"
+      ]
+    },
+    {
+      "id": "purchase-price",
+      "category": "concept",
+      "en": "purchase price",
+      "zh": "买入价格",
+      "zh_alt": [
+        "收购价",
+        "买价",
+        "购买价",
+        "购入价",
+        "收购价格"
+      ],
+      "aliases_en": [
+        "price you pay"
+      ],
+      "note": "名句 Price is what you pay; value is what you get 译“价格是你付出的，价值是你得到的”"
+    },
+    {
+      "id": "pe-ratio",
+      "category": "concept",
+      "en": "price/earnings ratio",
+      "zh": "市盈率",
+      "aliases_en": [
+        "P/E",
+        "price-earnings ratio"
+      ]
+    },
+    {
+      "id": "management",
+      "category": "concept",
+      "en": "management",
+      "zh": "管理层",
+      "zh_alt": [
+        "管理者",
+        "管理团队",
+        "经理人",
+        "管理人员",
+        "经营者"
+      ],
+      "aliases_en": [
+        "managers",
+        "CEO"
+      ]
+    },
+    {
+      "id": "corporate-culture",
+      "category": "concept",
+      "en": "culture",
+      "zh": "企业文化",
+      "zh_alt": [
+        "文化"
+      ],
+      "aliases_en": [
+        "corporate culture"
+      ]
+    },
+    {
+      "id": "corporate-governance",
+      "category": "concept",
+      "en": "corporate governance",
+      "zh": "公司治理",
+      "zh_alt": [
+        "董事会"
+      ],
+      "aliases_en": [
+        "board of directors",
+        "directors"
+      ]
+    },
+    {
+      "id": "integrity",
+      "category": "concept",
+      "en": "integrity",
+      "zh": "诚信",
+      "zh_alt": [
+        "声誉",
+        "名声",
+        "信誉",
+        "口碑",
+        "正直",
+        "品格"
+      ],
+      "aliases_en": [
+        "reputation"
+      ]
+    },
+    {
+      "id": "owner-orientation",
+      "category": "concept",
+      "en": "owner-related business principles",
+      "zh": "股东导向",
+      "zh_alt": [
+        "股东手册",
+        "所有者手册"
+      ],
+      "aliases_en": [
+        "owner's manual",
+        "owner-oriented"
+      ],
+      "note": "Owner's Manual 译《股东手册》"
+    },
+    {
+      "id": "tax-efficiency",
+      "category": "concept",
+      "en": "tax efficiency",
+      "zh": "税收效率",
+      "aliases_en": [
+        "tax-efficient"
+      ],
+      "note": "deferred tax 见 term 条目，译“递延税款”"
+    },
+    {
+      "id": "market-forecasts",
+      "category": "concept",
+      "en": "forecasts",
+      "zh": "市场预测",
+      "zh_alt": [
+        "预测"
+      ],
+      "aliases_en": [
+        "market forecasting",
+        "predictions"
+      ]
+    },
+    {
+      "id": "acquisitions",
+      "category": "concept",
+      "en": "acquisition",
+      "zh": "收购",
+      "zh_alt": [
+        "并购",
+        "购入",
+        "买下"
+      ],
+      "aliases_en": [
+        "acquisitions",
+        "acquire"
+      ]
+    },
+    {
+      "id": "undervalued",
+      "category": "concept",
+      "en": "undervalued",
+      "zh": "低估",
+      "zh_alt": [
+        "便宜",
+        "廉价",
+        "低价",
+        "划算"
+      ],
+      "aliases_en": [
+        "bargain",
+        "cigar butt"
+      ],
+      "note": "cigar butt 译“烟蒂股”"
+    },
+    {
+      "id": "bonds",
+      "category": "concept",
+      "en": "bonds",
+      "zh": "债券",
+      "zh_alt": [
+        "固定收益",
+        "国库券",
+        "短期国债"
+      ],
+      "aliases_en": [
+        "fixed-income",
+        "Treasury bills"
+      ],
+      "note": "Treasury bills 美国国库券"
+    },
+    {
+      "id": "convertible",
+      "category": "concept",
+      "en": "convertible preferred",
+      "zh": "可转换证券",
+      "zh_alt": [
+        "可转换",
+        "优先股"
+      ],
+      "aliases_en": [
+        "convertible",
+        "preferred stock"
+      ],
+      "note": "preferred stock 优先股"
+    },
+    {
+      "id": "berkshire-hathaway",
+      "category": "company",
+      "en": "Berkshire Hathaway",
+      "zh": "伯克希尔·哈撒韦",
+      "zh_alt": [
+        "伯克希尔"
+      ],
+      "aliases_en": [
+        "Berkshire"
+      ]
+    },
+    {
+      "id": "geico",
+      "category": "company",
+      "en": "GEICO",
+      "zh": "盖可保险",
+      "zh_alt": [
+        "盖可"
+      ],
+      "aliases_en": [
+        "Government Employees Insurance"
+      ]
+    },
+    {
+      "id": "coca-cola",
+      "category": "company",
+      "en": "Coca-Cola",
+      "zh": "可口可乐",
+      "aliases_en": [
+        "Coke"
+      ]
+    },
+    {
+      "id": "sees-candies",
+      "category": "company",
+      "en": "See's Candies",
+      "zh": "喜诗糖果",
+      "zh_alt": [
+        "喜诗"
+      ],
+      "aliases_en": [
+        "See's"
+      ]
+    },
+    {
+      "id": "national-indemnity",
+      "category": "company",
+      "en": "National Indemnity",
+      "zh": "国民保险公司",
+      "aliases_en": [
+        "National Indemnity Company"
+      ]
+    },
+    {
+      "id": "american-express",
+      "category": "company",
+      "en": "American Express",
+      "zh": "美国运通",
+      "aliases_en": [
+        "AmEx"
+      ]
+    },
+    {
+      "id": "washington-post",
+      "category": "company",
+      "en": "The Washington Post",
+      "zh": "华盛顿邮报",
+      "aliases_en": [
+        "Washington Post Company"
+      ]
+    },
+    {
+      "id": "nebraska-furniture-mart",
+      "category": "company",
+      "en": "Nebraska Furniture Mart",
+      "zh": "内布拉斯加家具店",
+      "aliases_en": [
+        "NFM",
+        "Furniture Mart"
+      ]
+    },
+    {
+      "id": "wells-fargo",
+      "category": "company",
+      "en": "Wells Fargo",
+      "zh": "富国银行",
+      "aliases_en": []
+    },
+    {
+      "id": "blue-chip-stamps",
+      "category": "company",
+      "en": "Blue Chip Stamps",
+      "zh": "蓝筹印花",
+      "aliases_en": [
+        "Blue Chip"
+      ]
+    },
+    {
+      "id": "capital-cities-abc",
+      "category": "company",
+      "en": "Capital Cities/ABC",
+      "zh": "大都会通信",
+      "zh_alt": [
+        "大都会"
+      ],
+      "aliases_en": [
+        "Capital Cities",
+        "Cap Cities"
+      ]
+    },
+    {
+      "id": "borsheims",
+      "category": "company",
+      "en": "Borsheim's",
+      "zh": "波仙珠宝",
+      "aliases_en": [
+        "Borsheims"
+      ]
+    },
+    {
+      "id": "moodys",
+      "category": "company",
+      "en": "Moody's",
+      "zh": "穆迪",
+      "aliases_en": []
+    },
+    {
+      "id": "general-re",
+      "category": "company",
+      "en": "General Re",
+      "zh": "通用再保险",
+      "aliases_en": [
+        "Gen Re",
+        "General Reinsurance"
+      ]
+    },
+    {
+      "id": "bnsf",
+      "category": "company",
+      "en": "BNSF",
+      "zh": "BNSF铁路",
+      "aliases_en": [
+        "Burlington Northern Santa Fe",
+        "Burlington Northern"
+      ]
+    },
+    {
+      "id": "gillette",
+      "category": "company",
+      "en": "Gillette",
+      "zh": "吉列",
+      "aliases_en": []
+    },
+    {
+      "id": "buffalo-news",
+      "category": "company",
+      "en": "Buffalo News",
+      "zh": "布法罗新闻报",
+      "aliases_en": [
+        "Buffalo Evening News"
+      ]
+    },
+    {
+      "id": "wesco",
+      "category": "company",
+      "en": "Wesco",
+      "zh": "韦斯科",
+      "aliases_en": [
+        "Wesco Financial"
+      ]
+    },
+    {
+      "id": "apple",
+      "category": "company",
+      "en": "Apple",
+      "zh": "苹果",
+      "aliases_en": []
+    },
+    {
+      "id": "midamerican",
+      "category": "company",
+      "en": "MidAmerican Energy",
+      "zh": "中美能源",
+      "aliases_en": [
+        "MidAmerican"
+      ]
+    },
+    {
+      "id": "bhe",
+      "category": "company",
+      "en": "Berkshire Hathaway Energy",
+      "zh": "伯克希尔·哈撒韦能源",
+      "aliases_en": [
+        "BHE"
+      ]
+    },
+    {
+      "id": "salomon",
+      "category": "company",
+      "en": "Salomon",
+      "zh": "所罗门",
+      "aliases_en": [
+        "Salomon Brothers",
+        "Salomon Inc"
+      ]
+    },
+    {
+      "id": "scott-fetzer",
+      "category": "company",
+      "en": "Scott Fetzer",
+      "zh": "斯科特·费泽",
+      "aliases_en": []
+    },
+    {
+      "id": "goldman-sachs",
+      "category": "company",
+      "en": "Goldman Sachs",
+      "zh": "高盛",
+      "aliases_en": []
+    },
+    {
+      "id": "clayton-homes",
+      "category": "company",
+      "en": "Clayton Homes",
+      "zh": "克莱顿房屋",
+      "aliases_en": [
+        "Clayton"
+      ]
+    },
+    {
+      "id": "bank-of-america",
+      "category": "company",
+      "en": "Bank of America",
+      "zh": "美国银行",
+      "aliases_en": [
+        "BofA"
+      ]
+    },
+    {
+      "id": "general-electric",
+      "category": "company",
+      "en": "General Electric",
+      "zh": "通用电气",
+      "aliases_en": [
+        "GE"
+      ]
+    },
+    {
+      "id": "marmon",
+      "category": "company",
+      "en": "Marmon",
+      "zh": "马蒙集团",
+      "aliases_en": [
+        "Marmon Group"
+      ]
+    },
+    {
+      "id": "kraft-heinz",
+      "category": "company",
+      "en": "Kraft Heinz",
+      "zh": "卡夫亨氏",
+      "zh_alt": [
+        "亨氏"
+      ],
+      "aliases_en": [
+        "Heinz"
+      ]
+    },
+    {
+      "id": "world-book",
+      "category": "company",
+      "en": "World Book",
+      "zh": "世界图书百科全书",
+      "aliases_en": []
+    },
+    {
+      "id": "freddie-mac",
+      "category": "company",
+      "en": "Freddie Mac",
+      "zh": "房地美",
+      "aliases_en": []
+    },
+    {
+      "id": "ibm",
+      "category": "company",
+      "en": "IBM",
+      "zh": "IBM",
+      "aliases_en": []
+    },
+    {
+      "id": "dexter-shoe",
+      "category": "company",
+      "en": "Dexter Shoe",
+      "zh": "德克斯特鞋业",
+      "aliases_en": [
+        "Dexter"
+      ]
+    },
+    {
+      "id": "us-bancorp",
+      "category": "company",
+      "en": "U.S. Bancorp",
+      "zh": "美国合众银行",
+      "aliases_en": [
+        "USB"
+      ]
+    },
+    {
+      "id": "netjets",
+      "category": "company",
+      "en": "NetJets",
+      "zh": "利捷航空",
+      "zh_alt": [
+        "利捷"
+      ],
+      "aliases_en": [
+        "Executive Jet"
+      ]
+    },
+    {
+      "id": "conocophillips",
+      "category": "company",
+      "en": "ConocoPhillips",
+      "zh": "康菲石油",
+      "aliases_en": []
+    },
+    {
+      "id": "flightsafety",
+      "category": "company",
+      "en": "FlightSafety",
+      "zh": "飞安公司",
+      "zh_alt": [
+        "飞安"
+      ],
+      "aliases_en": [
+        "FlightSafety International"
+      ]
+    },
+    {
+      "id": "lubrizol",
+      "category": "company",
+      "en": "Lubrizol",
+      "zh": "路博润",
+      "aliases_en": []
+    },
+    {
+      "id": "occidental",
+      "category": "company",
+      "en": "Occidental Petroleum",
+      "zh": "西方石油",
+      "aliases_en": [
+        "Occidental",
+        "OXY"
+      ]
+    },
+    {
+      "id": "iscar",
+      "category": "company",
+      "en": "Iscar",
+      "zh": "伊斯卡",
+      "aliases_en": [
+        "IMC"
+      ]
+    },
+    {
+      "id": "dairy-queen",
+      "category": "company",
+      "en": "Dairy Queen",
+      "zh": "冰雪皇后",
+      "aliases_en": [
+        "International Dairy Queen"
+      ]
+    },
+    {
+      "id": "petrochina",
+      "category": "company",
+      "en": "PetroChina",
+      "zh": "中国石油",
+      "aliases_en": []
+    },
+    {
+      "id": "precision-castparts",
+      "category": "company",
+      "en": "Precision Castparts",
+      "zh": "精密铸件",
+      "aliases_en": [
+        "PCC"
+      ]
+    },
+    {
+      "id": "fruit-of-the-loom",
+      "category": "company",
+      "en": "Fruit of the Loom",
+      "zh": "鲜果布衣",
+      "aliases_en": []
+    },
+    {
+      "id": "byd",
+      "category": "company",
+      "en": "BYD",
+      "zh": "比亚迪",
+      "aliases_en": []
+    },
+    {
+      "id": "itochu",
+      "category": "company",
+      "en": "Itochu",
+      "zh": "伊藤忠商事",
+      "aliases_en": []
+    },
+    {
+      "id": "mitsui",
+      "category": "company",
+      "en": "Mitsui",
+      "zh": "三井物产",
+      "aliases_en": []
+    },
+    {
+      "id": "mitsubishi",
+      "category": "company",
+      "en": "Mitsubishi",
+      "zh": "三菱商事",
+      "aliases_en": []
+    },
+    {
+      "id": "chevron",
+      "category": "company",
+      "en": "Chevron",
+      "zh": "雪佛龙",
+      "aliases_en": []
+    },
+    {
+      "id": "johns-manville",
+      "category": "company",
+      "en": "Johns Manville",
+      "zh": "约翰斯·曼维尔",
+      "aliases_en": []
+    },
+    {
+      "id": "kirby",
+      "category": "company",
+      "en": "Kirby",
+      "zh": "科比吸尘器",
+      "aliases_en": []
+    },
+    {
+      "id": "fechheimer",
+      "category": "company",
+      "en": "Fechheimer",
+      "zh": "费希海默制服",
+      "aliases_en": []
+    },
+    {
+      "id": "general-motors",
+      "category": "company",
+      "en": "General Motors",
+      "zh": "通用汽车",
+      "aliases_en": [
+        "GM"
+      ]
+    },
+    {
+      "id": "pilot",
+      "category": "company",
+      "en": "Pilot",
+      "zh": "Pilot旅行中心",
+      "aliases_en": [
+        "Pilot Travel Centers",
+        "Pilot Flying J"
+      ]
+    },
+    {
+      "id": "charlie-munger",
+      "category": "person",
+      "en": "Charlie Munger",
+      "zh": "查理·芒格",
+      "aliases_en": [
+        "Charlie",
+        "Munger"
+      ]
+    },
+    {
+      "id": "ben-graham",
+      "category": "person",
+      "en": "Ben Graham",
+      "zh": "本杰明·格雷厄姆",
+      "zh_alt": [
+        "格雷厄姆"
+      ],
+      "aliases_en": [
+        "Benjamin Graham",
+        "Graham"
+      ],
+      "note": "The Intelligent Investor 译《聪明的投资者》；Security Analysis 译《证券分析》"
+    },
+    {
+      "id": "ajit-jain",
+      "category": "person",
+      "en": "Ajit Jain",
+      "zh": "阿吉特·贾恩",
+      "aliases_en": [
+        "Ajit"
+      ]
+    },
+    {
+      "id": "greg-abel",
+      "category": "person",
+      "en": "Greg Abel",
+      "zh": "格雷格·阿贝尔",
+      "aliases_en": [
+        "Greg"
+      ]
+    },
+    {
+      "id": "mrs-b",
+      "category": "person",
+      "en": "Mrs. B",
+      "zh": "B夫人",
+      "aliases_en": [
+        "Rose Blumkin"
+      ]
+    },
+    {
+      "id": "todd-combs",
+      "category": "person",
+      "en": "Todd Combs",
+      "zh": "托德·库姆斯",
+      "aliases_en": [
+        "Todd"
+      ]
+    },
+    {
+      "id": "ted-weschler",
+      "category": "person",
+      "en": "Ted Weschler",
+      "zh": "泰德·韦施勒",
+      "aliases_en": [
+        "Ted"
+      ]
+    },
+    {
+      "id": "lou-simpson",
+      "category": "person",
+      "en": "Lou Simpson",
+      "zh": "卢·辛普森",
+      "aliases_en": []
+    },
+    {
+      "id": "tom-murphy",
+      "category": "person",
+      "en": "Tom Murphy",
+      "zh": "汤姆·墨菲",
+      "aliases_en": []
+    },
+    {
+      "id": "phil-fisher",
+      "category": "person",
+      "en": "Phil Fisher",
+      "zh": "菲利普·费雪",
+      "aliases_en": [
+        "Philip Fisher"
+      ]
+    },
+    {
+      "id": "t-underwriting-profit",
+      "category": "term",
+      "en": "underwriting profit",
+      "zh": "承保利润"
+    },
+    {
+      "id": "t-underwriting-loss",
+      "category": "term",
+      "en": "underwriting loss",
+      "zh": "承保亏损"
+    },
+    {
+      "id": "t-combined-ratio",
+      "category": "term",
+      "en": "combined ratio",
+      "zh": "综合成本率"
+    },
+    {
+      "id": "t-deferred-tax",
+      "category": "term",
+      "en": "deferred tax",
+      "zh": "递延税款",
+      "aliases_en": [
+        "deferred taxes"
+      ]
+    },
+    {
+      "id": "t-capital-gains-tax",
+      "category": "term",
+      "en": "capital gains tax",
+      "zh": "资本利得税"
+    },
+    {
+      "id": "t-annual-meeting",
+      "category": "term",
+      "en": "annual meeting",
+      "zh": "股东大会"
+    },
+    {
+      "id": "t-operating-earnings",
+      "category": "term",
+      "en": "operating earnings",
+      "zh": "经营收益"
+    },
+    {
+      "id": "t-realized-gains",
+      "category": "term",
+      "en": "realized capital gains",
+      "zh": "已实现资本利得"
+    },
+    {
+      "id": "t-gaap",
+      "category": "term",
+      "en": "GAAP",
+      "zh": "公认会计准则（GAAP）",
+      "zh_alt": [
+        "GAAP",
+        "公认会计准则"
+      ]
+    },
+    {
+      "id": "t-reinsurance",
+      "category": "term",
+      "en": "reinsurance",
+      "zh": "再保险",
+      "zh_alt": [
+        "分保"
+      ]
+    },
+    {
+      "id": "t-super-cat",
+      "category": "term",
+      "en": "super-cat",
+      "zh": "超级巨灾保险",
+      "zh_alt": [
+        "超级巨灾"
+      ]
+    },
+    {
+      "id": "t-loss-reserves",
+      "category": "term",
+      "en": "loss reserves",
+      "zh": "损失准备金"
+    },
+    {
+      "id": "t-cost-of-float",
+      "category": "term",
+      "en": "cost of float",
+      "zh": "浮存金成本"
+    },
+    {
+      "id": "t-return-on-equity",
+      "category": "term",
+      "en": "return on equity",
+      "zh": "股本回报率",
+      "zh_alt": [
+        "净资产收益率",
+        "权益回报率",
+        "股东权益回报率",
+        "股本收益率"
+      ]
+    },
+    {
+      "id": "t-equity-method",
+      "category": "term",
+      "en": "equity method",
+      "zh": "权益法"
+    },
+    {
+      "id": "t-investees",
+      "category": "term",
+      "en": "investees",
+      "zh": "被投资公司",
+      "zh_alt": [
+        "被投资企业",
+        "投资对象"
+      ]
+    },
+    {
+      "id": "t-wholly-owned",
+      "category": "term",
+      "en": "wholly-owned subsidiaries",
+      "zh": "全资子公司"
+    },
+    {
+      "id": "t-class-b",
+      "category": "term",
+      "en": "Class B shares",
+      "zh": "B类股"
+    },
+    {
+      "id": "t-sp500",
+      "category": "term",
+      "en": "S&P 500",
+      "zh": "标普500指数"
+    },
+    {
+      "id": "t-index-fund",
+      "category": "term",
+      "en": "index fund",
+      "zh": "指数基金"
+    },
+    {
+      "id": "t-partnership",
+      "category": "term",
+      "en": "Buffett Partnership",
+      "zh": "巴菲特合伙公司",
+      "zh_alt": [
+        "巴菲特合伙"
+      ]
+    },
+    {
+      "id": "t-generals",
+      "category": "term",
+      "en": "Generals",
+      "zh": "低估类（Generals）"
+    },
+    {
+      "id": "t-controls",
+      "category": "term",
+      "en": "Controls",
+      "zh": "控制类（Controls）"
+    },
+    {
+      "id": "t-dow",
+      "category": "term",
+      "en": "Dow",
+      "zh": "道琼斯指数",
+      "zh_alt": [
+        "道琼斯",
+        "道指",
+        "陶氏"
+      ]
+    },
+    {
+      "id": "t-shareholder-designated",
+      "category": "term",
+      "en": "shareholder-designated contributions",
+      "zh": "股东指定捐赠计划",
+      "zh_alt": [
+        "股东指定捐赠"
+      ]
+    },
+    {
+      "id": "t-elephant",
+      "category": "term",
+      "en": "elephant",
+      "zh": "大象",
+      "note": "指大型收购目标，elephant gun 译“猎象枪”"
+    },
+    {
+      "id": "t-tailwind",
+      "category": "term",
+      "en": "American Tailwind",
+      "zh": "美国顺风"
+    }
+  ]
+}

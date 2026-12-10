@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="搜索" description="搜索信件正文和实体页">
+  <h1 class="page-title">搜索</h1>
+  <p class="lede">搜索信件段落和实体页。索引在构建时由 Pagefind 生成。</p>
+  <div class="search-panel">
+    <input id="search-input" type="search" placeholder="搜索浮存金、Apple、回购……" autofocus />
+    <div class="search-filters">
+      <label>年份 <input id="year-from" type="number" min="1977" max="2024" value="1977" />–<input id="year-to" type="number" min="1977" max="2024" value="2024" /></label>
+      <label>语言 <select id="lang-filter"><option value="">全部</option><option value="zh">中文</option><option value="en">英文</option></select></label>
+      <label>类型 <select id="type-filter"><option value="">全部</option><option value="letter">信件</option><option value="entity">实体</option></select></label>
+    </div>
+  </div>
+  <div id="search-status"></div>
+  <div id="search-results"></div>
+  <script>
+    // @ts-nocheck
+    import { withBase } from '../../lib/url';
+    const input = document.getElementById('search-input');
+    const out = document.getElementById('search-results');
+    const status = document.getElementById('search-status');
+    const yf = document.getElementById('year-from'), yt = document.getElementById('year-to'), lf = document.getElementById('lang-filter'), tf = document.getElementById('type-filter');
+    let pagefind;
+    async function ensure() {
+      if (!pagefind) { pagefind = await import(/* @vite-ignore */ withBase('/pagefind/pagefind.js')); await pagefind.options({ baseUrl: withBase('/') }); await pagefind.init(); }
+    }
+    function passes(url, text) {
+      const year = Number(url.match(/bh-(\d{4})/)?.[1] || 0);
+      const isLetter = url.includes('/buffett/letters/');
+      const isEntity = /\/buffett\/(concepts|companies|people)\//.test(url);
+      if (tf.value === 'letter' && !isLetter) return false;
+      if (tf.value === 'entity' && !isEntity) return false;
+      if (isLetter && (year < Number(yf.value) || year > Number(yt.value))) return false;
+      const zh = /[\u4e00-\u9fff]/.test(text);
+      if (lf.value === 'zh' && !zh) return false;
+      if (lf.value === 'en' && zh) return false;
+      return true;
+    }
+    async function run() {
+      const q = input.value.trim();
+      out.innerHTML = ''; status.textContent = '';
+      if (!q) return;
+      await ensure();
+      const pagefindQuery = q.replace(/[\u4e00-\u9fff]+/g, (m) => [...m].join(' '));
+      const res = await pagefind.search(pagefindQuery);
+      const rows = [];
+      for (const r of res.results.slice(0, 30)) rows.push(await r.data());
+      rows.sort((a, b) => Number(b.url.includes('/letters/')) - Number(a.url.includes('/letters/')));
+      let n = 0;
+      for (const x of rows) {
+        const subs = x.sub_results?.length ? x.sub_results : [{ title: x.meta?.title || x.url, url: x.url, excerpt: x.excerpt }];
+        for (const s of subs.slice(0, 4)) {
+          const text = `${s.title || ''} ${s.excerpt || x.excerpt || ''}`;
+          const url = s.url || x.url;
+          if (!passes(url, text)) continue;
+          n++;
+          out.insertAdjacentHTML('beforeend', `<article class="search-hit"><a href="${url}">${s.title || x.meta?.title || url}</a><p>${s.excerpt || x.excerpt || ''}</p><small>${url}</small></article>`);
+          if (n >= 20) break;
+        }
+        if (n >= 20) break;
+      }
+      status.textContent = n ? `${n} 条结果` : '没有结果';
+    }
+    let timer;
+    for (const el of [input, yf, yt, lf, tf]) el.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 180); });
+    if (input.value) run();
+  </script>
+</BaseLayout>
+
+<style>
+.search-panel { border: 1px solid var(--line); border-radius: 1rem; padding: 1rem; margin: 1.5rem 0; }
+#search-input { width: 100%; font-size: 1.2rem; padding: 0.7rem 0.9rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--paper); color: var(--ink); }
+.search-filters { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 0.8rem; color: var(--ink-faint); font-size: 0.88rem; }
+.search-filters input[type='number'] { width: 4.5rem; }
+.search-hit { border-bottom: 1px solid var(--line); padding: 1rem 0; }
+.search-hit a { color: var(--accent); font-weight: 700; text-decoration: none; }
+.search-hit p { color: var(--ink-soft); }
+.search-hit small { color: var(--ink-faint); word-break: break-all; }
+#search-status { color: var(--ink-faint); }
+</style>

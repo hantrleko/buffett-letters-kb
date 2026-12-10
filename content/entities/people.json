@@ -1,0 +1,5625 @@
+[
+  {
+    "id": "charlie-munger",
+    "category": "person",
+    "zh": "查理·芒格",
+    "en": "Charlie Munger",
+    "aliases_en": [
+      "Charlie",
+      "Munger"
+    ],
+    "summary": "查理·芒格是巴菲特最重要的合伙人和伯克希尔副董事长。他促使巴菲特从“便宜公司”转向“伟大公司”，强调高质量企业、心理误判和多学科思维。巴菲特多次说，没有芒格，伯克希尔不会成为后来这个样子。",
+    "letterCount": 45,
+    "paragraphCount": 761,
+    "firstYear": 1980,
+    "lastYear": 2024,
+    "byYear": {
+      "1980": 2,
+      "1981": 1,
+      "1982": 1,
+      "1983": 6,
+      "1984": 9,
+      "1985": 8,
+      "1986": 12,
+      "1987": 16,
+      "1988": 22,
+      "1989": 20,
+      "1990": 12,
+      "1991": 14,
+      "1992": 15,
+      "1993": 13,
+      "1994": 17,
+      "1995": 18,
+      "1996": 20,
+      "1997": 18,
+      "1998": 22,
+      "1999": 15,
+      "2000": 22,
+      "2001": 14,
+      "2002": 17,
+      "2003": 20,
+      "2004": 21,
+      "2005": 14,
+      "2006": 27,
+      "2007": 14,
+      "2008": 21,
+      "2009": 31,
+      "2010": 28,
+      "2011": 26,
+      "2012": 31,
+      "2013": 21,
+      "2014": 40,
+      "2015": 23,
+      "2016": 17,
+      "2017": 14,
+      "2018": 18,
+      "2019": 11,
+      "2020": 20,
+      "2021": 13,
+      "2022": 16,
+      "2023": 12,
+      "2024": 9
+    },
+    "mentions": [
+      {
+        "pid": "bh-1980-p040",
+        "letterId": "bh-1980",
+        "year": 1980
+      },
+      {
+        "pid": "bh-1980-p095",
+        "letterId": "bh-1980",
+        "year": 1980
+      },
+      {
+        "pid": "bh-1981-p102",
+        "letterId": "bh-1981",
+        "year": 1981
+      },
+      {
+        "pid": "bh-1982-p119",
+        "letterId": "bh-1982",
+        "year": 1982
+      },
+      {
+        "pid": "bh-1983-p003",
+        "letterId": "bh-1983",
+        "year": 1983
+      },
+      {
+        "pid": "bh-1983-p007",
+        "letterId": "bh-1983",
+        "year": 1983
+      },
+      {
+        "pid": "bh-1983-p013",
+        "letterId": "bh-1983",
+        "year": 1983
+      },
+      {
+        "pid": "bh-1983-p042",
+        "letterId": "bh-1983",
+        "year": 1983
+      },
+      {
+        "pid": "bh-1983-p050",
+        "letterId": "bh-1983",
+        "year": 1983
+      },
+      {
+        "pid": "bh-1983-p076",
+        "letterId": "bh-1983",
+        "year": 1983
+      },
+      {
+        "pid": "bh-1984-p004",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p029",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p064",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p102",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p110",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p112",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p117",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p135",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p147",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1985-p008",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1985-p016",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1985-p018",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1985-p026",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1985-p121",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1985-p140",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1985-p151",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1985-p154",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1986-p007",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1986-p010",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1986-p011",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1986-p013",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1986-p015",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1986-p017",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1986-p023",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1986-p033",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1986-p054",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1986-p074",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1986-p109",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1986-p151",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1987-p014",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p015",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p018",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p040",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p052",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p054",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p086",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p094",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p098",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p101",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p103",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p108",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p141",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p142",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p171",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p172",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1988-p007",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p010",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p011",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p020",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p022",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p031",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p035",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p050",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p053",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p055",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p069",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p093",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p100",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p101",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p106",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p113",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p135",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p140",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p160",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p170",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p182",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p186",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1989-p009",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p021",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p025",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p030",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p064",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p094",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p116",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p121",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p123",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p130",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p140",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p153",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p161",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p164",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p168",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p172",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p186",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p195",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p196",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p202",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1990-p006",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1990-p007",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1990-p008",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1990-p014",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1990-p019",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1990-p052",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1990-p067",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1990-p082",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1990-p158",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1990-p165",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1990-p174",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1990-p179",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1991-p004",
+        "letterId": "bh-1991",
+        "year": 1991
+      },
+      {
+        "pid": "bh-1991-p010",
+        "letterId": "bh-1991",
+        "year": 1991
+      },
+      {
+        "pid": "bh-1991-p011",
+        "letterId": "bh-1991",
+        "year": 1991
+      },
+      {
+        "pid": "bh-1991-p047",
+        "letterId": "bh-1991",
+        "year": 1991
+      },
+      {
+        "pid": "bh-1991-p050",
+        "letterId": "bh-1991",
+        "year": 1991
+      },
+      {
+        "pid": "bh-1991-p056",
+        "letterId": "bh-1991",
+        "year": 1991
+      },
+      {
+        "pid": "bh-1991-p069",
+        "letterId": "bh-1991",
+        "year": 1991
+      },
+      {
+        "pid": "bh-1991-p093",
+        "letterId": "bh-1991",
+        "year": 1991
+      },
+      {
+        "pid": "bh-1991-p098",
+        "letterId": "bh-1991",
+        "year": 1991
+      },
+      {
+        "pid": "bh-1991-p105",
+        "letterId": "bh-1991",
+        "year": 1991
+      },
+      {
+        "pid": "bh-1991-p109",
+        "letterId": "bh-1991",
+        "year": 1991
+      },
+      {
+        "pid": "bh-1991-p119",
+        "letterId": "bh-1991",
+        "year": 1991
+      },
+      {
+        "pid": "bh-1991-p126",
+        "letterId": "bh-1991",
+        "year": 1991
+      },
+      {
+        "pid": "bh-1991-p129",
+        "letterId": "bh-1991",
+        "year": 1991
+      },
+      {
+        "pid": "bh-1992-p011",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p012",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p018",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p020",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p034",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p065",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p090",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p101",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p107",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p135",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p136",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p143",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p157",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p159",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p160",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1993-p012",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p014",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p016",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p033",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p048",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p049",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p082",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p099",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p122",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p134",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p135",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p138",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p149",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1994-p003",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p005",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p006",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p010",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p011",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p042",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p051",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p053",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p060",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p061",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p070",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p086",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p111",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p123",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p132",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p134",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p141",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1995-p006",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p011",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p014",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p015",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p039",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p054",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p072",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p085",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p086",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p112",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p114",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p128",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p129",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p132",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p134",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p154",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p157",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p158",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1996-p007",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p009",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p015",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p016",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p018",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p019",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p031",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p034",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p047",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p058",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p075",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p085",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p086",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p101",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p108",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p110",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p137",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p139",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p144",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1996-p147",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1997-p008",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p011",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p019",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p027",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p029",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p041",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p064",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p082",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p097",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p102",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p109",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p121",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p133",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p150",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p153",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p155",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p160",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p163",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1998-p004",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p005",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p016",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p019",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p023",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p027",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p047",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p048",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p077",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p089",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p090",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p092",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p100",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p101",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p107",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p111",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p114",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p137",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p142",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p147",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p150",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1998-p155",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1999-p007",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p010",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p023",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p025",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p072",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p077",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p099",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p111",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p112",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p114",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p125",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p126",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p130",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p139",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p160",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-2000-p015",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p016",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p022",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p031",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p037",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p039",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p041",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p046",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p066",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p068",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p074",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p104",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p128",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p135",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p136",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p140",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p143",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p144",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p156",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p160",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p170",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p173",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2001-p010",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p012",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p013",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p017",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p024",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p076",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p079",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p109",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p115",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p129",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p131",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p151",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p155",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p161",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2002-p013",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p023",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p049",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p112",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p124",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p128",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p139",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p142",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p144",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p148",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p150",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p182",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p185",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p196",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p211",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p215",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p223",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2003-p009",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p011",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p012",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p014",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p027",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p048",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p075",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p080",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p081",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p085",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p144",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p147",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p205",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p207",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p210",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p213",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p216",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p224",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p228",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p229",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2004-p008",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p010",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p012",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p017",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p048",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p090",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p104",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p118",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p132",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p139",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p152",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p157",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p174",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p175",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p191",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p204",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p218",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p220",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p224",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p233",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p235",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2005-p024",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p090",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p091",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p123",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p124",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p127",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p130",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p166",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p194",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p204",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p209",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p214",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p224",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p226",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2006-p016",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p020",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p022",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p037",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p043",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p046",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p048",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p055",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p056",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p084",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p100",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p102",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p113",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p131",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p160",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p161",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p174",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p180",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p183",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p185",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p186",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p192",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p201",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p219",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p224",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p235",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p237",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2007-p028",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2007-p033",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2007-p040",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2007-p046",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2007-p053",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2007-p073",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2007-p120",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2007-p151",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2007-p160",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2007-p194",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2007-p204",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2007-p209",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2007-p217",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2007-p219",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2008-p014",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p015",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p019",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p021",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p025",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p031",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p041",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p056",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p063",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p068",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p078",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p125",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p133",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p141",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p168",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p179",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p180",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p194",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p198",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p199",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p201",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2009-p006",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p009",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p012",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p016",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p018",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p019",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p020",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p021",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p028",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p029",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p030",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p032",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p035",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p057",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p062",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p082",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p135",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p148",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p149",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p150",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p156",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p161",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p162",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p169",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p173",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p174",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p177",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p187",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p188",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p190",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p193",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2010-p009",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p020",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p022",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p035",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p051",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p059",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p069",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p071",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p072",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p093",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p115",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p205",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p209",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p211",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p215",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p216",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p238",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p240",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p242",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p248",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p251",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p263",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p264",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p276",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p279",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p296",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p299",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p323",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2011-p006",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p010",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p011",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p012",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p021",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p036",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p041",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p044",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p046",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p057",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p060",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p071",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p075",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p086",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p107",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p113",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p116",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p125",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p142",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p168",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p205",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p209",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p215",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p217",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p220",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p221",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2012-p010",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p011",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p017",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p023",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p033",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p043",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p049",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p054",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p055",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p057",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p059",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p061",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p073",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p091",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p120",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p128",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p133",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p135",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p147",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p161",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p164",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p166",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p178",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p183",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p186",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p196",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p224",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p229",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p242",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p246",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p247",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2013-p008",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p030",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p032",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p038",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p050",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p052",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p054",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p056",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p058",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p060",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p073",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p092",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p134",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p175",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p176",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p206",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p229",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p230",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p245",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p249",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p250",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2014-p005",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p012",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p023",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p028",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p036",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p040",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p043",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p045",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p047",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p050",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p068",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p087",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p122",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p160",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p173",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p180",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p185",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p186",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p190",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p209",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p214",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p215",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p232",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p258",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p265",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p266",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p267",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p268",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p271",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p272",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p274",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p278",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p290",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p305",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p314",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p337",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p362",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p363",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p366",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p446",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2015-p014",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p028",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p049",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p051",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p057",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p058",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p073",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p122",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p207",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p210",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p211",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p227",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p228",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p230",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p231",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p240",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p245",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p253",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p255",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p264",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p269",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p272",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p275",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2016-p014",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p016",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p046",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p063",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p086",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p103",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p147",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p154",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p161",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p164",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p165",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p234",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p300",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p318",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p323",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p326",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p328",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2017-p022",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p030",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p031",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p070",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p095",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p104",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p171",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p175",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p185",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p192",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p195",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p197",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p200",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p207",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2018-p007",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p010",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p014",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p025",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p031",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p043",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p051",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p052",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p063",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p065",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p067",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p068",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p070",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p071",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p135",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p160",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p165",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p169",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2019-p006",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2019-p011",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2019-p012",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2019-p027",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2019-p110",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2019-p113",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2019-p118",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2019-p121",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2019-p159",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2019-p170",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2019-p173",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2020-p007",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p008",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p027",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p028",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p030",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p046",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p064",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p073",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p085",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p102",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p106",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p108",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p109",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p110",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p120",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p125",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p128",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p135",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p166",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p167",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2021-p005",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p008",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p013",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p029",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p051",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p052",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p054",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p066",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p069",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p096",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p098",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p101",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p106",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2022-p004",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p007",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p010",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p013",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p023",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p032",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p047",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p049",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p073",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p092",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p109",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p110",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p112",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p114",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p115",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2022-p123",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2023-p001",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p002",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p006",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p007",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p009",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p010",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p011",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p012",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p015",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p145",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p156",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p157",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2024-p008",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p024",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p028",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p046",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p058",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p076",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p111",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p113",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p115",
+        "letterId": "bh-2024",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": "ajit-jain",
+    "category": "person",
+    "zh": "阿吉特·贾恩",
+    "en": "Ajit Jain",
+    "aliases_en": [
+      "Ajit"
+    ],
+    "summary": "阿吉特·贾恩长期领导伯克希尔重要的再保险业务，是巴菲特最倚重的保险经理人之一。他以承保判断、风险定价和在巨灾风险中保持纪律著称。巴菲特多次用近乎夸张的赞扬形容他的价值。",
+    "letterCount": 35,
+    "paragraphCount": 97,
+    "firstYear": 1988,
+    "lastYear": 2024,
+    "byYear": {
+      "1988": 1,
+      "1989": 1,
+      "1990": 1,
+      "1992": 2,
+      "1993": 1,
+      "1994": 2,
+      "1995": 2,
+      "1996": 1,
+      "1997": 1,
+      "1998": 1,
+      "1999": 5,
+      "2000": 3,
+      "2001": 5,
+      "2002": 6,
+      "2003": 5,
+      "2004": 1,
+      "2005": 3,
+      "2006": 5,
+      "2007": 1,
+      "2008": 4,
+      "2009": 5,
+      "2010": 3,
+      "2011": 2,
+      "2012": 2,
+      "2013": 2,
+      "2014": 4,
+      "2015": 3,
+      "2016": 5,
+      "2017": 3,
+      "2018": 3,
+      "2019": 3,
+      "2020": 2,
+      "2021": 2,
+      "2023": 3,
+      "2024": 4
+    },
+    "mentions": [
+      {
+        "pid": "bh-1988-p085",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1989-p097",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1990-p076",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1992-p054",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p064",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1993-p069",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1994-p088",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p093",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1995-p070",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p077",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1996-p056",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1997-p054",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1998-p142",
+        "letterId": "bh-1998",
+        "year": 1998
+      },
+      {
+        "pid": "bh-1999-p039",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p040",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p041",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p044",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p158",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-2000-p063",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p064",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2000-p065",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2001-p082",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p083",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p084",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p085",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p086",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2002-p086",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p087",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p089",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p090",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p091",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2002-p092",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2003-p102",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p103",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p104",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p121",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p149",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2004-p070",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2005-p041",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p057",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2005-p060",
+        "letterId": "bh-2005",
+        "year": 2005
+      },
+      {
+        "pid": "bh-2006-p058",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p060",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p067",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p077",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p079",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2007-p090",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2008-p065",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p066",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p067",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2008-p125",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2009-p053",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p054",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p055",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p056",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2009-p057",
+        "letterId": "bh-2009",
+        "year": 2009
+      },
+      {
+        "pid": "bh-2010-p107",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p108",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2010-p216",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2011-p074",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p075",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2012-p078",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p079",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2013-p076",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p077",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2014-p070",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p072",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p424",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p437",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2015-p076",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p078",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p264",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2016-p091",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p094",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p098",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p103",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2016-p318",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2017-p185",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p207",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p208",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2018-p017",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p018",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p170",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2019-p090",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2019-p169",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2019-p170",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2020-p037",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p166",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2021-p027",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p028",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2023-p137",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p138",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p144",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2024-p024",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p087",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p094",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p119",
+        "letterId": "bh-2024",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": "ben-graham",
+    "category": "person",
+    "zh": "本杰明·格雷厄姆",
+    "en": "Ben Graham",
+    "aliases_en": [
+      "Benjamin Graham",
+      "Graham"
+    ],
+    "summary": "本杰明·格雷厄姆是巴菲特在哥伦比亚大学的老师和早期雇主，也是《证券分析》《聪明的投资者》的作者。他提出的安全边际、内在价值和市场先生观念，构成巴菲特投资方法的基础。巴菲特后来融合费雪和芒格的思想，但始终以格雷厄姆为最重要的老师。",
+    "letterCount": 23,
+    "paragraphCount": 44,
+    "firstYear": 1984,
+    "lastYear": 2023,
+    "byYear": {
+      "1984": 1,
+      "1985": 2,
+      "1987": 1,
+      "1988": 6,
+      "1990": 3,
+      "1992": 1,
+      "1993": 3,
+      "1994": 2,
+      "1995": 2,
+      "1997": 2,
+      "2000": 1,
+      "2001": 3,
+      "2004": 1,
+      "2006": 1,
+      "2007": 1,
+      "2008": 1,
+      "2010": 1,
+      "2011": 1,
+      "2013": 3,
+      "2014": 4,
+      "2017": 1,
+      "2022": 1,
+      "2023": 2
+    },
+    "mentions": [
+      {
+        "pid": "bh-1984-p109",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1985-p014",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1985-p128",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1987-p088",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1988-p117",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p148",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p152",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p166",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p167",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p170",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1990-p024",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1990-p127",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1990-p183",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1992-p086",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1993-p011",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p051",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p086",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1994-p008",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1994-p041",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1995-p043",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p045",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1997-p019",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1997-p122",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-2000-p162",
+        "letterId": "bh-2000",
+        "year": 2000
+      },
+      {
+        "pid": "bh-2001-p034",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p042",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2001-p044",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2004-p132",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2006-p211",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2007-p034",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2008-p025",
+        "letterId": "bh-2008",
+        "year": 2008
+      },
+      {
+        "pid": "bh-2010-p075",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2011-p057",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2013-p180",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p181",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p215",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2014-p176",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p261",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p350",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p408",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2017-p109",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2022-p104",
+        "letterId": "bh-2022",
+        "year": 2022
+      },
+      {
+        "pid": "bh-2023-p007",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p040",
+        "letterId": "bh-2023",
+        "year": 2023
+      }
+    ]
+  },
+  {
+    "id": "lou-simpson",
+    "category": "person",
+    "zh": "卢·辛普森",
+    "en": "Lou Simpson",
+    "aliases_en": [],
+    "summary": "卢·辛普森长期管理盖可保险的投资组合，是巴菲特高度信任的投资经理。他以独立、集中和长期的投资风格著称，巴菲特多次公开赞扬他的业绩和判断。",
+    "letterCount": 16,
+    "paragraphCount": 19,
+    "firstYear": 1982,
+    "lastYear": 2010,
+    "byYear": {
+      "1982": 1,
+      "1983": 1,
+      "1984": 1,
+      "1985": 1,
+      "1986": 1,
+      "1987": 1,
+      "1988": 1,
+      "1995": 1,
+      "1996": 1,
+      "1997": 1,
+      "1999": 2,
+      "2001": 1,
+      "2002": 1,
+      "2004": 2,
+      "2006": 2,
+      "2010": 1
+    },
+    "mentions": [
+      {
+        "pid": "bh-1982-p074",
+        "letterId": "bh-1982",
+        "year": 1982
+      },
+      {
+        "pid": "bh-1983-p102",
+        "letterId": "bh-1983",
+        "year": 1983
+      },
+      {
+        "pid": "bh-1984-p079",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1985-p115",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1986-p088",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1987-p104",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1988-p093",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1995-p052",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1996-p069",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-1997-p120",
+        "letterId": "bh-1997",
+        "year": 1997
+      },
+      {
+        "pid": "bh-1999-p005",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-1999-p062",
+        "letterId": "bh-1999",
+        "year": 1999
+      },
+      {
+        "pid": "bh-2001-p148",
+        "letterId": "bh-2001",
+        "year": 2001
+      },
+      {
+        "pid": "bh-2002-p011",
+        "letterId": "bh-2002",
+        "year": 2002
+      },
+      {
+        "pid": "bh-2004-p148",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2004-p151",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2006-p160",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2006-p167",
+        "letterId": "bh-2006",
+        "year": 2006
+      },
+      {
+        "pid": "bh-2010-p205",
+        "letterId": "bh-2010",
+        "year": 2010
+      }
+    ]
+  },
+  {
+    "id": "mrs-b",
+    "category": "person",
+    "zh": "B夫人",
+    "en": "Mrs. B",
+    "aliases_en": [
+      "Rose Blumkin"
+    ],
+    "summary": "B夫人罗丝·布卢姆金是内布拉斯加家具店的创始人，以极强的工作热情、节俭和顾客导向闻名。巴菲特收购她的公司后反复赞扬她几乎不可复制的商业能力。她是巴菲特心目中经营者诚信与专注的象征。",
+    "letterCount": 16,
+    "paragraphCount": 63,
+    "firstYear": 1983,
+    "lastYear": 2020,
+    "byYear": {
+      "1983": 6,
+      "1984": 7,
+      "1985": 3,
+      "1986": 4,
+      "1987": 5,
+      "1988": 9,
+      "1989": 3,
+      "1992": 5,
+      "1993": 4,
+      "1994": 1,
+      "1995": 1,
+      "1996": 1,
+      "2003": 2,
+      "2011": 2,
+      "2013": 4,
+      "2020": 6
+    },
+    "mentions": [
+      {
+        "pid": "bh-1983-p016",
+        "letterId": "bh-1983",
+        "year": 1983
+      },
+      {
+        "pid": "bh-1983-p022",
+        "letterId": "bh-1983",
+        "year": 1983
+      },
+      {
+        "pid": "bh-1983-p023",
+        "letterId": "bh-1983",
+        "year": 1983
+      },
+      {
+        "pid": "bh-1983-p025",
+        "letterId": "bh-1983",
+        "year": 1983
+      },
+      {
+        "pid": "bh-1983-p026",
+        "letterId": "bh-1983",
+        "year": 1983
+      },
+      {
+        "pid": "bh-1983-p028",
+        "letterId": "bh-1983",
+        "year": 1983
+      },
+      {
+        "pid": "bh-1984-p031",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p032",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p033",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p034",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p037",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p038",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p039",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1985-p078",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1985-p081",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1985-p172",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1986-p034",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1986-p035",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1986-p036",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1986-p152",
+        "letterId": "bh-1986",
+        "year": 1986
+      },
+      {
+        "pid": "bh-1987-p029",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p030",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p031",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p034",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1987-p181",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1988-p041",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p043",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p047",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p062",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p063",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p065",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p192",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p193",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1988-p194",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1989-p050",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p051",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1989-p052",
+        "letterId": "bh-1989",
+        "year": 1989
+      },
+      {
+        "pid": "bh-1992-p125",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p126",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p127",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p128",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1992-p129",
+        "letterId": "bh-1992",
+        "year": 1992
+      },
+      {
+        "pid": "bh-1993-p130",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p131",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p132",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1993-p145",
+        "letterId": "bh-1993",
+        "year": 1993
+      },
+      {
+        "pid": "bh-1994-p140",
+        "letterId": "bh-1994",
+        "year": 1994
+      },
+      {
+        "pid": "bh-1995-p162",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1996-p151",
+        "letterId": "bh-1996",
+        "year": 1996
+      },
+      {
+        "pid": "bh-2003-p179",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2003-p181",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2011-p139",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p140",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2013-p149",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p150",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p151",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2013-p152",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2020-p080",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p082",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p083",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p085",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p087",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p094",
+        "letterId": "bh-2020",
+        "year": 2020
+      }
+    ]
+  },
+  {
+    "id": "tom-murphy",
+    "category": "person",
+    "zh": "汤姆·墨菲",
+    "en": "Tom Murphy",
+    "aliases_en": [],
+    "summary": "汤姆·墨菲是大都会通信/ABC的传奇CEO，也是巴菲特最钦佩的经理人之一。他以节俭、理性和卓越的资本配置创造巨大股东价值，后来与巴菲特保持长期友谊。",
+    "letterCount": 14,
+    "paragraphCount": 16,
+    "firstYear": 1981,
+    "lastYear": 2024,
+    "byYear": {
+      "1981": 1,
+      "1984": 2,
+      "1985": 1,
+      "1987": 1,
+      "1988": 1,
+      "1990": 1,
+      "1995": 2,
+      "2003": 1,
+      "2004": 1,
+      "2007": 1,
+      "2012": 1,
+      "2015": 1,
+      "2019": 1,
+      "2024": 1
+    },
+    "mentions": [
+      {
+        "pid": "bh-1981-p021",
+        "letterId": "bh-1981",
+        "year": 1981
+      },
+      {
+        "pid": "bh-1984-p033",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1984-p150",
+        "letterId": "bh-1984",
+        "year": 1984
+      },
+      {
+        "pid": "bh-1985-p138",
+        "letterId": "bh-1985",
+        "year": 1985
+      },
+      {
+        "pid": "bh-1987-p104",
+        "letterId": "bh-1987",
+        "year": 1987
+      },
+      {
+        "pid": "bh-1988-p093",
+        "letterId": "bh-1988",
+        "year": 1988
+      },
+      {
+        "pid": "bh-1990-p111",
+        "letterId": "bh-1990",
+        "year": 1990
+      },
+      {
+        "pid": "bh-1995-p038",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-1995-p142",
+        "letterId": "bh-1995",
+        "year": 1995
+      },
+      {
+        "pid": "bh-2003-p080",
+        "letterId": "bh-2003",
+        "year": 2003
+      },
+      {
+        "pid": "bh-2004-p046",
+        "letterId": "bh-2004",
+        "year": 2004
+      },
+      {
+        "pid": "bh-2007-p067",
+        "letterId": "bh-2007",
+        "year": 2007
+      },
+      {
+        "pid": "bh-2012-p232",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2015-p255",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2019-p045",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2024-p004",
+        "letterId": "bh-2024",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": "ted-weschler",
+    "category": "person",
+    "zh": "泰德·韦施勒",
+    "en": "Ted Weschler",
+    "aliases_en": [
+      "Ted"
+    ],
+    "summary": "泰德·韦施勒是2012年前后加入伯克希尔的投资经理。巴菲特欣赏他的独立判断、长期视野和对企业的深入理解，让他与托德·库姆斯共同管理部分投资组合。",
+    "letterCount": 8,
+    "paragraphCount": 12,
+    "firstYear": 2011,
+    "lastYear": 2021,
+    "byYear": {
+      "2011": 1,
+      "2012": 3,
+      "2013": 1,
+      "2014": 2,
+      "2015": 2,
+      "2016": 1,
+      "2017": 1,
+      "2021": 1
+    },
+    "mentions": [
+      {
+        "pid": "bh-2011-p163",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2012-p029",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p157",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p228",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2013-p037",
+        "letterId": "bh-2013",
+        "year": 2013
+      },
+      {
+        "pid": "bh-2014-p033",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p366",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2015-p021",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p287",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2016-p204",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2017-p102",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2021-p043",
+        "letterId": "bh-2021",
+        "year": 2021
+      }
+    ]
+  },
+  {
+    "id": "todd-combs",
+    "category": "person",
+    "zh": "托德·库姆斯",
+    "en": "Todd Combs",
+    "aliases_en": [
+      "Todd"
+    ],
+    "summary": "托德·库姆斯是2010年加入伯克希尔的投资经理，后来还承担盖可相关管理职责。巴菲特看重他的分析能力、低风险偏好和对资本配置的严谨态度。",
+    "letterCount": 8,
+    "paragraphCount": 13,
+    "firstYear": 2010,
+    "lastYear": 2024,
+    "byYear": {
+      "2010": 1,
+      "2011": 2,
+      "2012": 3,
+      "2014": 2,
+      "2015": 2,
+      "2016": 1,
+      "2017": 1,
+      "2024": 1
+    },
+    "mentions": [
+      {
+        "pid": "bh-2010-p211",
+        "letterId": "bh-2010",
+        "year": 2010
+      },
+      {
+        "pid": "bh-2011-p009",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2011-p163",
+        "letterId": "bh-2011",
+        "year": 2011
+      },
+      {
+        "pid": "bh-2012-p029",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p157",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2012-p228",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2014-p033",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2014-p366",
+        "letterId": "bh-2014",
+        "year": 2014
+      },
+      {
+        "pid": "bh-2015-p021",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2015-p287",
+        "letterId": "bh-2015",
+        "year": 2015
+      },
+      {
+        "pid": "bh-2016-p204",
+        "letterId": "bh-2016",
+        "year": 2016
+      },
+      {
+        "pid": "bh-2017-p102",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2024-p033",
+        "letterId": "bh-2024",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": "greg-abel",
+    "category": "person",
+    "zh": "格雷格·阿贝尔",
+    "en": "Greg Abel",
+    "aliases_en": [
+      "Greg"
+    ],
+    "summary": "格雷格·阿贝尔长期负责伯克希尔能源业务，后来掌管非保险经营业务。巴菲特多次公开肯定他的经营能力，并在后期明确把伯克希尔未来经营责任交给他。",
+    "letterCount": 7,
+    "paragraphCount": 26,
+    "firstYear": 2017,
+    "lastYear": 2024,
+    "byYear": {
+      "2017": 2,
+      "2018": 3,
+      "2019": 3,
+      "2020": 3,
+      "2021": 4,
+      "2023": 4,
+      "2024": 7
+    },
+    "mentions": [
+      {
+        "pid": "bh-2017-p207",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2017-p208",
+        "letterId": "bh-2017",
+        "year": 2017
+      },
+      {
+        "pid": "bh-2018-p017",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p018",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2018-p170",
+        "letterId": "bh-2018",
+        "year": 2018
+      },
+      {
+        "pid": "bh-2019-p102",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2019-p169",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2019-p170",
+        "letterId": "bh-2019",
+        "year": 2019
+      },
+      {
+        "pid": "bh-2020-p159",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p162",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2020-p166",
+        "letterId": "bh-2020",
+        "year": 2020
+      },
+      {
+        "pid": "bh-2021-p039",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p040",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p082",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2021-p083",
+        "letterId": "bh-2021",
+        "year": 2021
+      },
+      {
+        "pid": "bh-2023-p092",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p096",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p142",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2023-p143",
+        "letterId": "bh-2023",
+        "year": 2023
+      },
+      {
+        "pid": "bh-2024-p013",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p058",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p087",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p101",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p105",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p106",
+        "letterId": "bh-2024",
+        "year": 2024
+      },
+      {
+        "pid": "bh-2024-p119",
+        "letterId": "bh-2024",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": "phil-fisher",
+    "category": "person",
+    "zh": "菲利普·费雪",
+    "en": "Phil Fisher",
+    "aliases_en": [
+      "Philip Fisher"
+    ],
+    "summary": "菲利普·费雪是成长股投资思想的重要作者，强调深入研究企业质量、管理和长期前景。巴菲特称自己的方法融合了格雷厄姆与费雪，费雪帮助他更重视优秀企业。",
+    "letterCount": 3,
+    "paragraphCount": 3,
+    "firstYear": 1979,
+    "lastYear": 2020,
+    "byYear": {
+      "1979": 1,
+      "2012": 1,
+      "2020": 1
+    },
+    "mentions": [
+      {
+        "pid": "bh-1979-p079",
+        "letterId": "bh-1979",
+        "year": 1979
+      },
+      {
+        "pid": "bh-2012-p217",
+        "letterId": "bh-2012",
+        "year": 2012
+      },
+      {
+        "pid": "bh-2020-p129",
+        "letterId": "bh-2020",
+        "year": 2020
+      }
+    ]
+  }
+]

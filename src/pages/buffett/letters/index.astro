@@ -1,0 +1,65 @@
+---
+import { withBase } from '../../../lib/url';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+const letters = (await getCollection('lettersEn')).sort((a, b) => a.data.year - b.data.year);
+const translationStatus = new Map<string, '已译' | '部分'>();
+const youdaoRatios = new Map<string, number>();
+const englishCounts = new Map(letters.map((letter) => [letter.data.id, letter.data.paragraphs.length]));
+for (const entry of await getCollection('lettersZh')) {
+  const valid = entry.data.paragraphs.filter((p: { text: string }) => p.text.trim() && !p.text.includes('[待译]'));
+  const unfinished = valid.length < (englishCounts.get(entry.data.id) ?? Infinity);
+  translationStatus.set(entry.data.id, unfinished ? '部分' : '已译');
+  const youdaoCount = valid.filter((p: { src?: string }) => p.src === 'youdao').length;
+  if (valid.length && youdaoCount) youdaoRatios.set(entry.data.id, Math.round((youdaoCount / valid.length) * 100));
+}
+const groups = new Map<number, typeof letters>();
+for (const letter of letters) {
+  const decade = Math.floor(letter.data.year / 10) * 10;
+  if (!groups.has(decade)) groups.set(decade, []);
+  groups.get(decade)!.push(letter);
+}
+---
+
+<BaseLayout title="巴菲特致股东信全集" description="按年代浏览巴菲特致伯克希尔股东信">
+  <div class="eyebrow">Warren Buffett · Berkshire Hathaway</div>
+  <h1 class="page-title">致股东信全集</h1>
+  <p class="lede">从 1977 年至今的伯克希尔股东信，按年代编排。已上线中文的信件可直接进入中英对照阅读。</p>
+
+  {[...groups.entries()].map(([decade, items]) => (
+    <section class="decade-section">
+      <div class="decade-heading">
+        <h2>{decade}s</h2>
+        <span>{items.length} 封</span>
+      </div>
+      <div class="letter-grid">
+        {items.map((letter) => (
+          <a class="letter-card" href={withBase(`/buffett/letters/${letter.data.id}/`)} data-letter-id={letter.data.id}>
+            <div class="card-year">{letter.data.year}</div>
+            <div class="card-title en-font">{letter.data.title}</div>
+            <div class="card-meta">
+              <span>{letter.data.paragraphs.length} 段</span>
+              {translationStatus.get(letter.data.id) ? <span class="translation-badge">{translationStatus.get(letter.data.id)}</span> : <span>未译</span>}
+              {youdaoRatios.has(letter.data.id) && <span class="mt-ratio">机翻 {youdaoRatios.get(letter.data.id)}%</span>}
+              <span class="read-state"></span>
+            </div>
+            <div class="read-progress"><i></i></div>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+  <script>
+    // @ts-nocheck
+    import { getProgress } from '../../../lib/store';
+    const rows = await getProgress();
+    const map = new Map(rows.map((x) => [x.letterId, x]));
+    document.querySelectorAll('.letter-card[data-letter-id]').forEach((card) => {
+      const p = map.get(card.dataset.letterId);
+      if (!p) return;
+      card.querySelector('.read-state').textContent = p.done ? '已读' : `${Math.round(p.percent * 100)}%`;
+      card.querySelector('.read-progress i').style.width = `${Math.round(p.percent * 100)}%`;
+    });
+  </script>
+</BaseLayout>

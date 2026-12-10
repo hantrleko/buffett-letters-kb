@@ -1,0 +1,98 @@
+---
+import { withBase } from '../../../lib/url';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import conceptsData from '../../../../content/entities/concepts.json';
+import companiesData from '../../../../content/entities/companies.json';
+import peopleData from '../../../../content/entities/people.json';
+
+const entitySets: Record<string, any[]> = {
+  concepts: conceptsData as any[],
+  companies: companiesData as any[],
+  people: peopleData as any[],
+};
+
+export function getStaticPaths() {
+  const entitySets: Record<string, any[]> = {
+    concepts: conceptsData as any[],
+    companies: companiesData as any[],
+    people: peopleData as any[],
+  };
+  return Object.entries(entitySets).flatMap(([kind, rows]) =>
+    rows.map((e) => ({ params: { kind, id: e.id }, props: { e, kind } }))
+  );
+}
+
+const { e, kind } = Astro.props as { e: any; kind: string };
+const all = Object.entries(entitySets).flatMap(([kindPath, rows]) => rows.map((x) => ({ ...x, kindPath })));
+const letters = Object.fromEntries((await getCollection('lettersEn')).map((entry) => [entry.data.id, entry.data]));
+const zhs = Object.fromEntries((await getCollection('lettersZh')).map((entry) => [
+  entry.data.id,
+  new Map(entry.data.paragraphs.map((p: { pid: string; text: string }) => [p.pid, p.text])),
+]));
+const mentionSet = new Set<string>(e.mentions.map((m: any) => m.pid));
+const related = all
+  .filter((x) => x.id !== e.id)
+  .map((x) => ({ ...x, count: x.mentions.filter((m: any) => mentionSet.has(m.pid)).length }))
+  .filter((x) => x.count > 0)
+  .sort((a, b) => b.count - a.count)
+  .slice(0, 10);
+const byYear = new Map<number, any[]>();
+for (const m of e.mentions) {
+  if (!byYear.has(m.year)) byYear.set(m.year, []);
+  byYear.get(m.year)!.push(m);
+}
+const years = Array.from({ length: 48 }, (_, i) => 1977 + i);
+const escapeMap: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;' };
+const esc = (s: string) => s.replace(/[&<>]/g, (c) => escapeMap[c] || c);
+function textOf(m: any) {
+  const z = zhs[m.letterId]?.get(m.pid);
+  const en = letters[m.letterId]?.paragraphs.find((p: any) => p.pid === m.pid)?.text || '';
+  return { text: z || en, en: !z };
+}
+function mark(s: string) {
+  let h = esc(s);
+  for (const q of [e.zh, e.en, ...(e.aliases_en || [])]) {
+    if (!q || q.length < 2) continue;
+    try {
+      h = h.replace(new RegExp('(?<![A-Za-z0-9])' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![A-Za-z0-9])', 'gi'), (m) => `<mark>${m}</mark>`);
+    } catch {}
+  }
+  return h;
+}
+const kindName = kind === 'concepts' ? '核心概念' : kind === 'companies' ? '重要公司' : '关键人物';
+---
+
+<BaseLayout title={`${e.zh}｜${e.en}`} description={e.summary}>
+  <div data-pagefind-body>
+  <div class="eyebrow"><a href={withBase(`/buffett/${kind}/`)}>{kindName}</a></div>
+  <h1 class="page-title">{e.zh} <span class="en-font">{e.en}</span></h1>
+  <p class="lede">{e.summary}</p>
+  <p><strong>{e.letterCount}</strong> 封信 · <strong>{e.paragraphCount}</strong> 个段落 · {e.firstYear}–{e.lastYear}</p>
+  <div class="year-strip">
+    {years.map((y) => e.byYear[String(y)] ? <a href={`#y${y}`}>{y}</a> : <span class="inactive-year">{y}</span>)}
+  </div>
+  {related.length > 0 && (
+    <section>
+      <h2>相关实体</h2>
+      <p>{related.map((x) => <a class="entity-chip" href={withBase(`/buffett/${x.kindPath}/${x.id}/`)}>{x.zh} ({x.count})</a>)}</p>
+    </section>
+  )}
+  <h2>观点演变</h2>
+  {[...byYear.keys()].sort((a, b) => a - b).map((y) => (
+    <section id={`y${y}`} class="year-group">
+      <h3>{y}</h3>
+      {byYear.get(y)!.map((m) => {
+        const t = textOf(m);
+        return (
+          <blockquote class={t.en ? 'entity-quote en-font' : 'entity-quote'}>
+            <a href={withBase(`/buffett/letters/${m.letterId}/#${m.pid}`)}>{m.pid}</a>
+            {t.en && <span class="untranslated-badge">英文原文</span>}
+            <span set:html={mark(t.text)}></span>
+          </blockquote>
+        );
+      })}
+    </section>
+  ))}
+  </div>
+</BaseLayout>

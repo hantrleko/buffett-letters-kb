@@ -1,0 +1,60 @@
+---
+import { withBase } from '../../lib/url';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import paths from '../../../content/paths.json';
+
+export function getStaticPaths() {
+  return paths.map((path) => ({ params: { id: path.id }, props: { path } }));
+}
+const { path } = Astro.props;
+function stepLink(step: any) {
+  if (step.pid) {
+    const letterId = step.pid.split('-').slice(0, 2).join('-');
+    return withBase(`/buffett/letters/${letterId}/#${step.pid}`);
+  }
+  return withBase(`/buffett/letters/${step.letterId}/`);
+}
+function stepLetter(step: any) { return step.pid ? step.pid.split('-').slice(0, 2).join('-') : step.letterId; }
+---
+
+<BaseLayout title={path.title} description={path.description}>
+  <div class="eyebrow"><a href={withBase('/paths/')}>学习路径</a></div>
+  <h1 class="page-title">{path.title}</h1>
+  <p class="lede">{path.description}</p>
+  <ol class="path-steps">
+    {path.steps.map((step: any, i: number) => (
+      <li data-letter={stepLetter(step)} data-pid={step.pid || ''}>
+        <span class="step-no">{i + 1}</span>
+        <a href={stepLink(step)}>{step.pid ?? step.letterId}</a>
+        <p>{step.why}</p>
+        <span class="step-state">未开始</span>
+      </li>
+    ))}
+  </ol>
+  <script>
+    // @ts-nocheck
+    import { getProgress } from '../../lib/store';
+    const rows = await getProgress();
+    const map = new Map(rows.map((x) => [x.letterId, x]));
+    const num = (pid) => Number(pid?.match(/p(\d+)$/)?.[1] || 0);
+    document.querySelectorAll('.path-steps li').forEach((li) => {
+      const p = map.get(li.dataset.letter);
+      const state = li.querySelector('.step-state');
+      if (!p) return;
+      const done = p.done || (li.dataset.pid && num(p.lastPid) >= num(li.dataset.pid));
+      state.textContent = done ? '已完成' : `进行中 ${Math.round(p.percent * 100)}%`;
+      li.classList.toggle('done', Boolean(done));
+    });
+  </script>
+</BaseLayout>
+
+<style>
+.path-steps { list-style: none; padding: 0; margin: 2rem 0; }
+.path-steps li { position: relative; border: 1px solid var(--line); border-radius: 0.8rem; padding: 1rem 1rem 1rem 3rem; margin-bottom: 0.8rem; }
+.step-no { position: absolute; left: 1rem; top: 1rem; color: var(--accent); font-weight: 700; }
+.path-steps a { color: var(--accent); font-weight: 700; text-decoration: none; }
+.path-steps p { margin: 0.35rem 0; }
+.step-state { color: var(--ink-faint); font-size: 0.82rem; }
+li.done { border-color: color-mix(in srgb, var(--accent) 50%, var(--line)); }
+li.done .step-state { color: var(--accent); }
+</style>

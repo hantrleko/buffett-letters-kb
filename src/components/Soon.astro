@@ -1,0 +1,14 @@
+---
+import { withBase } from '../lib/url';
+interface Props {
+  section: string;
+}
+const { section } = Astro.props;
+---
+
+<div class="soon-card">
+  <div class="eyebrow">Coming soon</div>
+  <h1>{section}即将上线</h1>
+  <p>这一模块正在整理中。当前版本优先提供股东信的英文原文、逐段对齐阅读器和中文译文框架。</p>
+  <p><a class="translation-badge" href={withBase('/buffett/letters/')}>先阅读股东信</a></p>
+</div>
